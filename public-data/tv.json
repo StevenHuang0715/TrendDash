@@ -1,0 +1,234 @@
+{
+  "id": "tv",
+  "name": "電視新聞",
+  "updated_at": "2026-12-05T14:53:31+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "雲林首起驗票結果出爐！差2票沒翻盤　「這人」維持當選",
+      "url": "https://news.tvbs.com.tw/politics/4061073",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a24473-1e40-70fd-bd89-a4d69acb467e.jpg?w=1067&h=600&t=16x9&c=0,44,573,366&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "花蓮驗票首日完成52處 2投票所「投票比領票多1張」",
+      "url": "https://news.ebc.net.tw/news/politics/583983",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/05/1796462642_63207.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T09:29:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "桃園福海宮驚傳行刑式槍擊！7旬主委心臟、頭部中彈身亡",
+      "url": "https://news.tvbs.com.tw/local/4061127",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a24500-2434-7361-9c57-b84aecd075a5.jpg?w=1067&h=600&t=16x9&wp=l,t&c=45,10,1135,623&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "快訊／輝達首度延季財報 查台灣出貨是否合規",
+      "url": "https://news.ebc.net.tw/news/business/583982",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/05/1796462555_49843.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T09:23:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "陳水扁突喊「不要再造神」！選後大吐真心話　疑一次偷臭2人",
+      "url": "https://news.tvbs.com.tw/politics/4060977",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2438f-1b4c-73f4-b035-6bdc90632384.jpg?w=1067&h=600&t=16x9&wp=l,t&c=0,0,996,560&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "雲林首件驗票出爐！阿丹里長「1票差距變2票」未翻盤",
+      "url": "https://news.ebc.net.tw/news/politics/584019",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/05/1796475462_79998.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T13:19:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "網內互打？鄭麗文海巡稱網友「您真內行」　徐巧芯竟嗆主席：何意味",
+      "url": "https://news.tvbs.com.tw/politics/4061018",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a24406-30fc-7370-9fb0-968c7b2f392d.jpg?w=1067&h=600&t=16x9&wp=l,t&c=0,0,1920,1080&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "受不了無性生活！32歲人妻拍成人片解決需求：不算偷吃",
+      "url": "https://news.ebc.net.tw/news/world/583995",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/05/1796466447_50337.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T10:46:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "天氣／下週「一路降溫」變天！冷空氣南下橫掃　連5天狂下雨",
+      "url": "https://news.tvbs.com.tw/life/4060955",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2434c-5803-7098-b22e-cc038315c116.png?w=1067&h=600&t=16x9&wp=r,t&c=0,3,960,543&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "詹江村「提告男大生」才知對方悲慘遭遇 他困惑：我錯了嗎？",
+      "url": "https://news.ebc.net.tw/news/politics/584013",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/05/1796474639_27117.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T13:11:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "黃仁勳「指甲成意外焦點」！多根變色引熱議　醫師揭可能原因",
+      "url": "https://news.tvbs.com.tw/world/4060735",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a23ff4-34ec-7077-ad04-1cc766d26554.png?w=1067&h=600&t=16x9&wp=r,t&c=0,0,1600,900&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "南鯤鯓金爐焦屍 竟與25年前安平廟宇命案有驚人巧合",
+      "url": "https://news.ebc.net.tw/news/society/583992",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/05/1796465687_41703.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T10:14:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "賴清德選後出招了！擬邀選將餐敘、親授新科首長注意事項",
+      "url": "https://news.tvbs.com.tw/politics/4061023",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2224e-53be-70fa-91b1-e57ef8e4681b.jpg?w=1067&h=600&t=16x9&wp=l,t&c=4,0,3288,1847&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "快訊／桃園宮廟主委遭槍殺！ 知情人士曝恩怨內幕",
+      "url": "https://news.ebc.net.tw/news/society/584034",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/05/1796480541_58661.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T14:19:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "黃仁勳恩愛次數地點全公開！　他斷言：黃樂說1句就破功",
+      "url": "https://news.tvbs.com.tw/world/4061163",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2452c-1ead-714c-a42a-3270da0eb49b.jpg?w=1067&h=600&t=16x9&wp=l,t&c=1030,682,2841,1701&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "花蓮縣長驗票爆重大瑕疵！新城鄉2票所「投票數竟比領票多」",
+      "url": "https://news.ebc.net.tw/news/politics/583968",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/04/1796421012_92963.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T23:23:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "五連霸老將宣布「進軍國會」！參戰立委補選　還原歷史真相",
+      "url": "https://news.tvbs.com.tw/politics/4061067",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a24466-0828-73b9-9705-21ca9c89e38e.jpg?w=1067&h=600&t=16x9&c=0,113,1362,879&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "代天府男屍非輕生？專家指金爐可化煞 「1可能」釀恐怖命案",
+      "url": "https://news.ebc.net.tw/news/living/583980",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/05/1796461585_17779.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T09:15:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "快訊／彰化清晨6點死亡車禍！47歲女騎重機自撞分隔島噴飛不治",
+      "url": "https://news.tvbs.com.tw/local/4061079",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a24480-749c-72cd-ab7a-c346ee0e4ffb.png?w=1067&h=600&t=16x9&wp=l,t&c=322,175,1502,839&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "黃仁勳認了「先主動追求」！與黃樂發生3至4次性關係",
+      "url": "https://news.ebc.net.tw/news/world/584007",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/05/1796470457_63936.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T11:40:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "11度執行不副署！卓榮泰：阻止立院違憲支出1兆元",
+      "url": "https://news.ebc.net.tw/news/politics/584020",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/05/1796477109_42169.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T13:23:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "台中女教師校慶日墜樓身亡 校方回應了",
+      "url": "https://news.ebc.net.tw/news/society/584077",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/05/1796496212_12972.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T19:11:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "川普力挺黃仁勳 搬出魏哲家撐腰「他也會說黃最聰明」",
+      "url": "https://news.ebc.net.tw/news/world/583967",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/04/1796423829_24153.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T22:52:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "里長選舉有效票袋現蹤人行道 議員要求蔣萬安查明來源",
+      "url": "https://news.ebc.net.tw/news/politics/584071",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/05/1796495242_60891.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T18:58:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "南太平洋規模6.1極淺層地震！震源深度僅10公里",
+      "url": "https://news.ebc.net.tw/news/world/584050",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/05/1796485196_35896.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T15:43:00+08:00",
+      "meta": "東森新聞"
+    }
+  ]
+}

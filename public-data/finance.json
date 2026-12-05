@@ -1,0 +1,279 @@
+{
+  "id": "finance",
+  "name": "財經新聞",
+  "updated_at": "2026-12-05T14:53:35+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "台積電創辦人張忠謀 親揭改變他命運的三個習慣",
+      "url": "https://money.udn.com/money/story/5612/9922244",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35584959.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T16:17:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "黃仁勳安全許可遭撤銷！美能源部長：目前無恢復計畫",
+      "url": "https://news.cnyes.com/news/id/6681258",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6681258/m/b1f7f25c73d15e57f067aa0eab54e662.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T06:31:08+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "輝達重查台灣出貨 究竟查什麼？將攸關單季來自台灣303億美元營收",
+      "url": "https://money.udn.com/money/story/123398/9922175",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35584851.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=852&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T15:11:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "美股下周邁入23小時交易時代 亞洲投資者將迎來哪些變化？",
+      "url": "https://news.cnyes.com/news/id/6681426",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6681426/m/fb22eb920f6c11a6f9b5866858b7cfb8.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T06:35:22+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "影／台積電美國亞利桑那州新廠目前規模有多大？最新官方空拍來了",
+      "url": "https://money.udn.com/money/story/5612/9921702",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35584102.jpg&M=1&s=Y&x=119&y=0&sw=1012&sh=675&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T10:35:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "黃仁勳揭盧特尼克是「主要聯繫對象」！一年見面數次、會簡訊、通電話",
+      "url": "https://news.cnyes.com/news/id/6681484",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6681484/m/1cbe3b581191d29be0c3ea64e432f12f.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T06:10:05+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "黃仁勳參院作證和NVIDIA財報出包可能的影響：科技股算總帳日來了",
+      "url": "https://money.udn.com/money/story/123398/9922316",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35585069.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T17:34:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "黃仁勳閉門問訊重點一次看！承認輝達晶片遭走私中國、曾讓手機電腦離身、親自談妥川普25%抽成",
+      "url": "https://news.cnyes.com/news/id/6681473",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6681473/m/3e14cb6b321249ff4f926e5a23f24fdc.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T08:10:05+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "輝達財報出狀況添利空……下周開盤前 五件值得留意的國際大事",
+      "url": "https://money.udn.com/money/story/123398/9922292",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35585057.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T17:07:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "黃仁勳揭輝達投資內幕！每年評估50至100家公司、親自參與重大交易",
+      "url": "https://news.cnyes.com/news/id/6681437",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6681437/m/890c1caf65355dead214081072a6d167.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T07:10:06+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "三年前搶著逃離中國 如今卻又搬回去！惠普、華碩、宏碁為何集體回頭？",
+      "url": "https://money.udn.com/money/story/5612/9921348",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35583581.jpg&M=1&s=Y&x=0&y=0&sw=792&sh=528&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T00:18:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "伊朗稱擊落美軍F-16戰機！飛行員獲救、川普：不排除遭擊中",
+      "url": "https://news.cnyes.com/news/id/6681539",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6681539/m/c73cef9d14b586c4fe3a9c4bbfe466e7.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T09:10:03+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "宏匯：缺工、缺料影響 台北雙星延至 2029 完工",
+      "url": "https://money.udn.com/money/story/5612/9921291",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/04/35583518.png&M=1&s=Y&x=0&y=266&sw=1080&sh=720&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T02:36:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "鴻海11月營收1.26兆元創同期新高年增49% 前11月突破10兆元",
+      "url": "https://news.cnyes.com/news/id/6681535",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6681535/m/864d2b2df88244415eeb434136009ffb.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T07:56:13+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "台積電鳳凰城 P5 動土典禮 魏哲家：AI 需求帶動、產能供不應求",
+      "url": "https://money.udn.com/money/story/5612/9921403",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/24/35549287.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T03:15:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "蘋果、AMD、博通搶台積電晶圓！魏哲家急喊設備商加快交貨",
+      "url": "https://news.cnyes.com/news/id/6681420",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6681420/m/43879d401ceb87292b9fee6b937f3d19.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T05:10:07+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "黃仁勳風波燒進財報 輝達董事會認內控重大缺失 延交季報重查台灣出貨",
+      "url": "https://money.udn.com/money/story/123398/9921603",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35583935.jpg&M=1&s=Y&x=0&y=0&sw=1158&sh=772&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T09:45:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "囤幣大戶Metaplanet 考慮出售15%比特幣持倉",
+      "url": "https://news.cnyes.com/news/id/6681524",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6681524/m/6c238fcf00b66f5267ab828e0a6b6245.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T07:02:58+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "美股展望／費半重挫6.4% 輝達吐光復職行情 下周博通財報考驗 AI 信心",
+      "url": "https://money.udn.com/money/story/123398/9921896",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35584377.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T12:07:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "「我一個字也不信」！共和黨重砲質詢黃仁勳 川普力挺遇考驗",
+      "url": "https://news.cnyes.com/news/id/6681133",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6681133/m/42d44dff209b3f556b4dfd36966e284c.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T12:30:04+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "0050、0056、0052將換血 新布局藏投資密碼",
+      "url": "https://money.udn.com/money/story/5618/9921303",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/09/28/35370260.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T03:11:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "DeepSeek搭配華為晶片 伯恩斯坦：輝達CUDA在中國推論市場優勢鬆動",
+      "url": "https://news.cnyes.com/news/id/6680839",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6680839/m/df6c2989b2a9d732daef08e35a119016.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T22:17:47+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "傳輝達 AI 供應鏈出貨踩煞車？少數有疑慮客戶停止出貨 其他正常出貨",
+      "url": "https://money.udn.com/money/story/5612/9922321",
+      "thumbnail": "https://udn.com/upf/2017_news/noimg_cid1001_8.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T17:39:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "〈貴金屬盤後〉非農意外減少6000人！黃金逆轉收高 美元與殖利率回落助攻反彈",
+      "url": "https://news.cnyes.com/news/id/6680982",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6680982/m/f8c935b9052c171c2f1c35c9b9f545ae.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T22:10:04+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "觀黃仁勳國會作證有何感想？克魯曼舉5點痛批川普政府貪腐",
+      "url": "https://money.udn.com/money/story/5599/9921314",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/04/35583544.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T23:40:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "台積電亞利桑那擴廠動土 魏哲家笑喊「沒晶圓可分了」 蘇姿丰一上台就要貨",
+      "url": "https://news.cnyes.com/news/id/6681103",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6681103/m/0e3d67f5b92d1388a98b5a95efcc4fed.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T20:23:51+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "外資持股台積電比率降至68%、2005年來最低 二大主要原因",
+      "url": "https://money.udn.com/money/story/5612/9921241",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/02/35573315.jpg&M=1&s=Y&x=0&y=0&sw=629&sh=419&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T02:43:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "最新！輝達確認延遲提交10-Q季報 揭內控重大缺失、將重查台灣出貨",
+      "url": "https://news.cnyes.com/news/id/6681280",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6681280/m/52f31b722cefb6fa8fbdb4041c953a35.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T22:50:06+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "16檔「三優」股內外資力捧 可望搭作帳順風車",
+      "url": "https://money.udn.com/money/story/5607/9921275",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/02/35574604.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T03:12:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "中國學者在量子糾錯領域取得關鍵突破",
+      "url": "https://news.cnyes.com/news/id/6680833",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6680833/m/57db5fbd6aaa1893c73812d1df4bbf38.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T14:10:03+00:00",
+      "meta": "鉅亨網"
+    }
+  ]
+}

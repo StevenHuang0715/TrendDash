@@ -1,0 +1,99 @@
+{
+  "id": "trends",
+  "name": "Google 熱搜",
+  "updated_at": "2026-12-05T14:54:15+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "六合彩",
+      "url": "https://www.google.com/search?q=%E5%85%AD%E5%90%88%E5%BD%A9",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkJT0ADmIzEnUUpLOH--_ot3DuRw5Zj0hIw-CxKZ6OyGQ5_opp_9x_YPLF7Xs",
+      "score": 2000,
+      "score_label": "2000+ 次搜尋",
+      "time": "Sat, 5 Dec 2026 05:30:00 -0800",
+      "meta": "六合彩12.08頭獎1300萬攪珠前攻略！6個最旺號碼+2招增中獎機會"
+    },
+    {
+      "title": "man utd đấu với coventry",
+      "url": "https://www.google.com/search?q=man%20utd%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20coventry",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4-bRYuxRVhaMlmIDVUJI65DhcCBuwV5qGdCF_O9U9t0gnAFBmMIjWq7ZbT58",
+      "score": 200,
+      "score_label": "200+ 次搜尋",
+      "time": "Sat, 5 Dec 2026 06:30:00 -0800",
+      "meta": "CĐV MU quá khích chặn cửa sân tập, không cho đội bóng tới Old Trafford"
+    },
+    {
+      "title": "man utd vs coventry city",
+      "url": "https://www.google.com/search?q=man%20utd%20vs%20coventry%20city",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsn-TiTLTadQkcpc3q0E44udbLSNTUOD7qC1UXUnFCm0RwJvxsdY0WlT-R80w",
+      "score": 200,
+      "score_label": "200+ 次搜尋",
+      "time": "Sat, 5 Dec 2026 06:30:00 -0800",
+      "meta": "Manchester United vs Coventry City: Premier League preview, team news, stats & head-to-head"
+    },
+    {
+      "title": "曼聯 對 科芬特里城",
+      "url": "https://www.google.com/search?q=%E6%9B%BC%E8%81%AF%20%E5%B0%8D%20%E7%A7%91%E8%8A%AC%E7%89%B9%E9%87%8C%E5%9F%8E",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN7m_hX5XLQRANdcv9uVKLkZZNc7Zk_Q6zApHV_OMfDAy9aVlSfGqKABILSVo",
+      "score": 200,
+      "score_label": "200+ 次搜尋",
+      "time": "Sat, 5 Dec 2026 06:20:00 -0800",
+      "meta": "[流言板]波切蒂诺：对考文垂是非赢不可的比赛，相信曼联会调整过来"
+    },
+    {
+      "title": "信號2",
+      "url": "https://www.google.com/search?q=%E4%BF%A1%E8%99%9F2",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4iRL-GLJgSnXZOwipemnlDirIWFk4ZysCgc67slpAexI75PtMIQdwmbHiP8E",
+      "score": 200,
+      "score_label": "200+ 次搜尋",
+      "time": "Sat, 5 Dec 2026 05:40:00 -0800",
+      "meta": "倒數開播！《信號2》預告懸念滿滿：趙震雄「死了」？金憓秀X李帝勳「等了15年」一句話全網沸騰！安宰弘重啟對講機神秘登場！"
+    },
+    {
+      "title": "好搭檔2",
+      "url": "https://www.google.com/search?q=%E5%A5%BD%E6%90%AD%E6%AA%942",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmsHrOdzxcfKaZQArGLJeyN8ePD0vKP7X6AxXdZKqB_I7fobeADVoX3cXEfe8",
+      "score": 100,
+      "score_label": "100+ 次搜尋",
+      "time": "Sat, 5 Dec 2026 06:40:00 -0800",
+      "meta": "《好搭档2》收视破10%再创新高！张娜拉、金惠奫正式联手：「跟我一起做吧」"
+    },
+    {
+      "title": "丁寧",
+      "url": "https://www.google.com/search?q=%E4%B8%81%E5%AF%A7",
+      "thumbnail": null,
+      "score": 100,
+      "score_label": "100+ 次搜尋",
+      "time": "Sat, 5 Dec 2026 06:30:00 -0800",
+      "meta": null
+    },
+    {
+      "title": "利物浦",
+      "url": "https://www.google.com/search?q=%E5%88%A9%E7%89%A9%E6%B5%A6",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6tmXWSebJ1eO1FAQxXPQneiac6ss4RM1jGEDE1Eh_C6LCeYyO3BrqzheBtXA",
+      "score": 100,
+      "score_label": "100+ 次搜尋",
+      "time": "Sat, 5 Dec 2026 06:10:00 -0800",
+      "meta": "[流言板]切尔西本赛季定位球xG排名倒数，却已打入7球并列英超第一"
+    },
+    {
+      "title": "eth",
+      "url": "https://www.google.com/search?q=eth",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0b0AWiLgRIdEfv1x399cNPvt_xteKE0DDqwAzaqbBQPkNDPHhWMbvTVFy7GE",
+      "score": 100,
+      "score_label": "100+ 次搜尋",
+      "time": "Sat, 5 Dec 2026 05:50:00 -0800",
+      "meta": "Where Will Ethereum Be in 3 Years?"
+    },
+    {
+      "title": "航空",
+      "url": "https://www.google.com/search?q=%E8%88%AA%E7%A9%BA",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnGRQrufMjlTjggPyTMGTnMMeY_RT6LluCymSDARk2-ecxhnFvOykJcyvKeqY",
+      "score": 100,
+      "score_label": "100+ 次搜尋",
+      "time": "Sat, 5 Dec 2026 05:50:00 -0800",
+      "meta": "近在眼前！歼－35A首次静态亮相珠海航展"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": "world",
+  "name": "國際新聞",
+  "updated_at": "2026-12-05T14:53:37+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
+      "url": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T00:14:03.408Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "德國在台協會負責人：台灣有事等於歐洲有事",
+      "url": "https://www.dw.com/zh-hant/德國在台協會負責人台灣有事等於歐洲有事/a-80141443",
+      "thumbnail": "https://static.dw.com/image/75045595_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T12:11:39.183Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生",
+      "url": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/4220/live/1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T04:24:57.325Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "非洲年輕人調查：中國幾乎與歐洲一樣有吸引力",
+      "url": "https://www.dw.com/zh-hant/非洲年輕人調查中國幾乎與歐洲一樣有吸引力/a-80143835",
+      "thumbnail": "https://static.dw.com/image/79155112_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T15:00:16.606Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "黃仁勳在聽證會承認「晶片被走私到中國」",
+      "url": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T02:35:44.185Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "長平觀察： 「老大哥」在香港睜開一萬隻眼睛",
+      "url": "https://www.dw.com/zh-hant/長平觀察-老大哥在香港睜開一萬隻眼睛/a-80138728",
+      "thumbnail": null,
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T10:50:03.412Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "中國男子將一位日本女子推落東京鐵軌，將被控謀殺",
+      "url": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/e666/live/47a269f0-ee1b-11f1-83d7-ad6ae28802fd.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-03T04:41:13.569Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "美聯邦法官下令釋放被ICE拘留的中國籍博士生",
+      "url": "https://www.dw.com/zh-hant/美聯邦法官下令釋放被ice拘留的中國籍博士生/a-80139337",
+      "thumbnail": "https://static.dw.com/image/80012517_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T10:12:09.58Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "不只「一孕傻三年」：懷孕重塑母親大腦，影響延續至產後多年",
+      "url": "https://www.bbc.com/zhongwen/articles/cm20vzqlg18yo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0cf7/live/ff292330-ef0f-11f1-bd44-5519a705eaf5.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T03:33:32.786Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "德國趨勢：半數民眾認為對烏克蘭資金援助過多",
+      "url": "https://www.dw.com/zh-hant/德國趨勢半數民眾認為對烏克蘭資金援助過多/a-80139669",
+      "thumbnail": "https://static.dw.com/image/79992008_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T10:56:21.546Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治",
+      "url": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/bd79/live/426e0320-eeea-11f1-af3f-872a6c69bb08.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-03T09:17:24.698Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "德語媒體：習近平讓高層人人自危",
+      "url": "https://www.dw.com/zh-hant/德語媒體習近平讓高層人人自危/a-80143868",
+      "thumbnail": null,
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T14:56:56.964Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
+      "url": "https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/b2c1/live/f7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T09:57:17.326Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "比亞迪推遲匈牙利廠投產　毛焦爾總理：須守環保勞工法規",
+      "url": "https://www.dw.com/zh-hant/比亞迪推遲匈牙利廠投產毛焦爾總理須守環保勞工法規/a-80140457",
+      "thumbnail": "https://static.dw.com/image/80032439_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T11:24:34.654Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "台灣地方選舉：16字全名「王妃」如何高票當選桃園市議員？",
+      "url": "https://www.bbc.com/zhongwen/articles/cmwy4lkq7jq7o/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/30a2/live/686207e0-ebe1-11f1-8b3e-2f7fe53d3e04.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-11-29T10:46:38.816Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "黃仁勳醜聞後首公開聽證 回應晶片走私中國疑雲",
+      "url": "https://www.dw.com/zh-hant/黃仁勳醜聞後首公開聽證-回應晶片走私中國疑雲/a-80137713",
+      "thumbnail": "https://static.dw.com/image/80136429_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T07:05:45.182Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "陳吉寧被調查：「清華系」失勢、「上海跳板」失靈與政治局委員落馬創紀錄",
+      "url": "https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/d057/live/8d390820-e80d-11f1-ab42-55d8d8278025.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-11-24T14:54:54.995Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "德語媒體：台灣選民不怕北京的恐嚇",
+      "url": "https://www.dw.com/zh-hant/德語媒體台灣選民不怕北京的恐嚇/a-80099287",
+      "thumbnail": null,
+      "score": null,
+      "score_label": null,
+      "time": "2026-11-30T15:13:10.765Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "中國提新規 擬限制人類與機器人建立情感關係",
+      "url": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-04T03:19:01.692Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "德語媒體：西方世界的嚴重誤判",
+      "url": "https://www.dw.com/zh-hant/德語媒體加入世貿反而鞏固了共產黨的一黨專政/a-80119112",
+      "thumbnail": null,
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-02T13:59:20.262Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "美國封堵海外算力  騰訊總裁稱「讓中國所有人都倒退了」",
+      "url": "https://www.dw.com/zh-hant/美國封堵海外算力-騰訊總裁稱讓中國所有人都倒退了/a-80117054",
+      "thumbnail": "https://static.dw.com/image/73594974_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-02T12:31:16.483Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "荷蘭首相：美國限制光刻機出口至中國「極其不明智」",
+      "url": "https://www.dw.com/zh-hant/荷蘭首相美國限制晶片製造設備出口至中國極其不明智/a-80121220",
+      "thumbnail": "https://static.dw.com/image/79420947_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-02T15:40:51.999Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "太空不再和平 德國斥巨資研發太空進攻武器",
+      "url": "https://www.dw.com/zh-hant/太空不再和平-德國斥巨資研發太空進攻武器/a-80129531",
+      "thumbnail": "https://static.dw.com/image/80016348_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-03T12:38:30.805Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "東京推人落軌案掀怒火 日群眾包圍中國使館抗議",
+      "url": "https://www.dw.com/zh-hant/東京推人落軌案掀怒火-日群眾包圍中國使館抗議/a-80125563",
+      "thumbnail": "https://static.dw.com/image/80125228_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-03T07:37:24.988Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "台灣「九合一」選舉後 北京警告：統一勢不可擋",
+      "url": "https://www.dw.com/zh-hant/台灣地方選舉-北京警告統一大勢不可阻擋/a-80089992",
+      "thumbnail": "https://static.dw.com/image/65300138_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-11-29T12:04:26.248Z",
+      "meta": "DW 德國之聲中文"
+    }
+  ]
+}
