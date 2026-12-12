@@ -1,0 +1,279 @@
+{
+  "id": "finance",
+  "name": "財經新聞",
+  "updated_at": "2026-12-12T12:57:34+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "國際油價重挫、美股電子盤黑翻紅 台指期夜盤戰37K",
+      "url": "https://money.udn.com/money/story/11112/9935173",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/06/18/35057102.jpg&M=1&s=Y&x=0&y=0&sw=1197&sh=798&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T21:04:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "「極具實力的領導者」Palantir執行長打破沉默談黃仁勳：輝達無可取代",
+      "url": "https://news.cnyes.com/news/id/6690963",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6690963/m/309efb02f0d6890c9bce5ad8fe39037d.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T04:30:04+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "台股庫藏股潮來了！欣興、信驊等100家備妥4,956億元銀彈進場護盤",
+      "url": "https://money.udn.com/money/story/5607/9935226",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/03/35579560.jpg&M=1&s=Y&x=0&y=0&sw=1250&sh=834&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T22:03:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "美股「23小時交易」首周：輝達夜盤成交22億美元 亞洲投資人成主力",
+      "url": "https://news.cnyes.com/news/id/6691431",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6691431/m/8e0d4ca9c2f7c73d8a4dc065f19a2076.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T05:40:08+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "作家會被AI取代嗎？諾貝爾文學獎得主莫言：「這種」作家無可取代",
+      "url": "https://money.udn.com/money/story/5599/9935329",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35604686.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T23:12:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "美國國會明年易主！民主黨擬撤部分川普關稅！加拿大成焦點 白宮否決權是關卡",
+      "url": "https://news.cnyes.com/news/id/6691548",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6691548/m/7281f8e502d9dbb5f37ffb35b0bbea9d.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T03:20:04+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "台積先進晶圓暫停銷陸 外資看後市不同調",
+      "url": "https://money.udn.com/money/story/5607/9935347",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35604702.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=852&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T02:18:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "輝達調查燒向川普政府！國會追查盧特尼克、盧比歐等高層",
+      "url": "https://news.cnyes.com/news/id/6691604",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6691604/m/fee2dd472f472e4e1d2467bf5bf6f31b.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T04:40:07+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "美股隨油價大跌減輕通膨疑慮而止跌 下周輪由甲骨文、美光解答 AI 疑慮",
+      "url": "https://money.udn.com/money/story/123398/9936192",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/12/35605862.jpg&M=1&s=Y&x=0&y=83&sw=1280&sh=853&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T13:21:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "奧特曼道歉後GPT-6.3 Astra震撼登場！9項測試7項奪冠 成本僅Claude十一分之一",
+      "url": "https://news.cnyes.com/news/id/6691586",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6691586/m/55dcf678ab61a42bfa895df79a005d3b.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T04:20:03+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "美股周四為何暴跌？華爾街大多頭：買家罷工 場邊伺機而動",
+      "url": "https://money.udn.com/money/story/123398/9935198",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35604513.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T21:37:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "川普與普丁達成俄烏節日停火共識！俄美烏三方表態",
+      "url": "https://news.cnyes.com/news/id/6691555",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6691555/m/e7b93973821d1b9ad732bdf38bdfdddf.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T04:30:45+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "AI 資料中心遇「完美風暴」 資金、電力、政策、晶片列管都成阻礙",
+      "url": "https://money.udn.com/money/story/5599/9935378",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/2025/12/15/2/33964399.jpg&s=Y&x=0&y=0&sw=1277&sh=852&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T02:57:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "輝達股價距Polymarket「AI泡沫破裂」門檻僅剩4.6%！較峰值已下跌約47%",
+      "url": "https://news.cnyes.com/news/id/6691585",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6691585/m/856109f574e0794ef8e6f2d48e93adbc.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T08:10:06+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "美股早盤／AI疑慮與反彈拉鋸 三大指數平盤震盪 費半逆勢勁揚1%",
+      "url": "https://money.udn.com/money/story/123398/9935279",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35604645.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T22:48:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "Meta AI代理Muse資安爭議大遭調查！亂報別人帳戶餘額、偷看加密訊息「嚴重侵犯隱私」",
+      "url": "https://news.cnyes.com/news/id/6691708",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6691708/m/cc549bb642ce0b4b6abf96be8d389c4c.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T10:10:05+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "台塑、富邦強強聯手 進軍 AI 基建 共同建設大型運算中心",
+      "url": "https://money.udn.com/money/story/5612/9935313",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/10/35601160.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T01:29:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "模型層進、算力租賃層出！Anthropic 上市不到一個月進那指100 CoreWeave被移出",
+      "url": "https://news.cnyes.com/news/id/6691610",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6691610/m/58196dde5066b41d90340441a53c0e81.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T04:50:04+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "證交稅連16紅！前11月稅收4.49兆創新高 全年估超徵這麼多",
+      "url": "https://money.udn.com/money/story/6710/9935332",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/04/35581728.jpg&M=1&s=Y&x=0&y=31&sw=1280&sh=854&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T02:08:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "逾22萬美元布局「末日買權」！神祕交易押注市場極端震盪",
+      "url": "https://news.cnyes.com/news/id/6691400",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6691400/m/d3a53a3a4e6b07dc8a5f99a1de5ed61f.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T05:21:42+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "台積電2027年徵才招募面談會明年1月登場 開放跨區職缺面談",
+      "url": "https://money.udn.com/money/story/5612/9935408",
+      "thumbnail": "https://udn.com/upf/2017_news/noimg_cid1001_7.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T23:31:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "〈紐約匯市〉美元兌歐元連八週走升 利率前景支撐",
+      "url": "https://news.cnyes.com/news/id/6690952",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6690952/m/e5f0d7fa91bf01da06209078817f1819.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T21:51:28+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "總統：十年投資3.3兆建先進算力 三大支柱發展主權 AI 模型",
+      "url": "https://money.udn.com/money/story/7307/9935374",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35604706.jpg&M=1&s=Y&x=254&y=168&sw=747&sh=499&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T02:49:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "〈貴金屬盤後〉Fed明年預料進一步升息 黃金周線下跌1.7%",
+      "url": "https://news.cnyes.com/news/id/6690828",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6690828/m/a1c80368196e819c33044f1bb606a241.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T22:57:30+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "美股止跌反彈了嗎？美銀揭觸底時機 密切關注這3個徵兆",
+      "url": "https://money.udn.com/money/story/123398/9936377",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/12/35606189.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=300&exp=3600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T16:48:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "台積電2027徵才鳴槍 元月5日起展開一對一面談 鎖定副工程師與技術員",
+      "url": "https://news.cnyes.com/news/id/6691090",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6691090/m/88dbf48670927a20dc897fc4bc5a3eff.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T00:30:03+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "輝達海外 AI 設備只租不賣 台鏈「美國製造」戰略更重要了",
+      "url": "https://money.udn.com/money/story/5612/9935351",
+      "thumbnail": "https://udn.com/upf/2017_news/noimg_cid1001_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T02:21:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "〈美股盤後〉晶片股反彈仍難翻身！道瓊、標普週跌逾3% 那指終止連二週漲",
+      "url": "https://news.cnyes.com/news/id/6690796",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6690796/m/0ca49a71c09c5f40a0ee568cee452b44.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T21:43:33+00:00",
+      "meta": "鉅亨網"
+    },
+    {
+      "title": "逛全聯口渴竟開瓶試喝再放回貨架！全聯硬起來將採法律行動",
+      "url": "https://money.udn.com/money/story/5612/9936086",
+      "thumbnail": "https://udn.com/upf/2017_news/noimg_cid1001_6.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T12:21:00+08:00",
+      "meta": "經濟日報"
+    },
+    {
+      "title": "〈能源盤後〉地緣政治溢價快速消退！原油重挫6%至8月低點 布油失守85美元",
+      "url": "https://news.cnyes.com/news/id/6691413",
+      "thumbnail": "https://cimg.cnyes.cool/prod/news/6691413/m/7a6f3be6d93893d964fad7e584814d3b.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T22:30:53+00:00",
+      "meta": "鉅亨網"
+    }
+  ]
+}

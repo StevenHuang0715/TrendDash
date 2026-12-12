@@ -1,0 +1,324 @@
+{
+  "id": "world",
+  "name": "國際新聞",
+  "updated_at": "2026-12-12T12:57:36+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "哈里、梅根、約翰遜、馬克龍全遭殃 道德黑客曝光護照資料外洩事件",
+      "url": "https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T13:34:06.035Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "巴菲特的開放式婚姻",
+      "url": "https://cn.nytimes.com/style/20261211/warren-buffett-astrid-menks-susie-buffett-marriage/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/02/multimedia/ST-BUFFETT-OPEN-MARRIAGE-fbpm/ST-BUFFETT-OPEN-MARRIAGE-fbpm-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T00:03:02+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "習近平將再會川普 本屆G20有哪些看點？",
+      "url": "https://www.dw.com/zh-hant/習近平將再會川普-本屆g20有哪些看點/a-80200789",
+      "thumbnail": "https://static.dw.com/image/77965446_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T13:53:52.568Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
+      "url": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T10:07:58.525Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "美國聯邦執法部門搜查神韻藝術團紐約總部",
+      "url": "https://cn.nytimes.com/usa/20261211/shen-yun-investigation-federal-raid/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/10/multimedia/10met-shen-yun-01-qbtk/10met-shen-yun-01-qbtk-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-10T18:13:16+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "專訪成蕾：我不能讓中國監獄的故事沒人知道",
+      "url": "https://www.dw.com/zh-hant/專訪成蕾我不能讓中國監獄的故事沒人知道/a-80186090",
+      "thumbnail": "https://static.dw.com/image/80186134_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T03:29:15.075Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間",
+      "url": "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/d3b5/live/ba42c130-f528-11f1-8db4-1dd05332343c.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T09:01:26.530Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "在美鐵列車上偶遇拜登",
+      "url": "https://cn.nytimes.com/usa/20261211/biden-amtrak-train/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/10/us/10dc-biden-amtrak/10dc-biden-amtrak-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-10T18:11:25+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "德語媒體：入世25周年——中國的崛起與西方的衰落",
+      "url": "https://www.dw.com/zh-hant/德語媒體入世25周年中國的崛起與西方的衰落/a-80202962",
+      "thumbnail": "https://static.dw.com/image/77752911_602.png",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T14:54:47.661Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉",
+      "url": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/e7e7/live/69927200-f52b-11f1-a177-cdd300155b36.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T13:53:26.799Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "家人稱美國地震學家陳友麟在中國被祕密審判",
+      "url": "https://cn.nytimes.com/world/20261211/china-trump-north-korea-seismologist-trial/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-china-us-seismologist-mhtl/10int-china-us-seismologist-mhtl-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T03:19:27+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "英偉達推出防範晶片走私措施 美國會議員猛烈抨擊",
+      "url": "https://www.dw.com/zh-hant/英偉達推出防範晶片走私措施-美國會議員猛烈抨擊/a-80199516",
+      "thumbnail": "https://static.dw.com/image/80148184_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T11:44:56.017Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "移民梁傑財紐約遇害：為何引發中國網絡討伐谷愛凌等亞裔名人？",
+      "url": "https://www.bbc.com/zhongwen/articles/cx62p1z336rjo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/102b/live/83c86530-f477-11f1-a84a-317f12e8f123.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-10T09:57:25.545Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "在英偉達醜聞中，站在對立面的萬斯與魯比奧",
+      "url": "https://cn.nytimes.com/usa/20261211/rubio-vance-nvidia/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/10/us/10dc-vance-rubio/10dc-vance-rubio-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T02:07:42+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "政治抑鬱像「鼻炎」如影隨形：專訪中國紀錄片導演周子傑",
+      "url": "https://www.dw.com/zh-hant/政治抑鬱像鼻炎如影隨形專訪中國紀錄片導演周子傑/a-80197391",
+      "thumbnail": "https://static.dw.com/image/80198003_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T09:53:43.211Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "加迪·艾森科特：成功取代內塔尼亞胡的以色列新總理",
+      "url": "https://www.bbc.com/zhongwen/articles/cq1k9y90we1ro/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/f5eb/live/f8c86150-db59-11f1-a701-fddedf244c16.png",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T15:35:19.455Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "英偉達醜聞攪動國際局勢，歐洲重新調整與中美關係",
+      "url": "https://cn.nytimes.com/business/20261211/nvidia-europe-asml-us/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-Nvidia-Europe-04-fmtp/09Biz-Nvidia-Europe-04-fmtp-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T04:33:02+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "中國「入世」25年——利弊之辯與全球貿易秩序之變",
+      "url": "https://www.dw.com/zh-hant/中國入世25年利弊之辯與全球貿易秩序之變/a-80192771",
+      "thumbnail": "https://static.dw.com/image/76885019_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-10T14:41:07.817Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "花23萬元能買一份國企工作？BBC調查中國「鐵飯碗」背後的招聘陷阱",
+      "url": "https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-10T15:09:21.169Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "美國眾議院通過法案，禁止中國汽車在美國銷售",
+      "url": "https://cn.nytimes.com/usa/20261210/congress-china-car-ban/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/09/multimedia/09biz-china-car-ban-whqt/09biz-china-car-ban-whqt-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-10T02:19:22+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "德語媒體：面對中美霸凌  歐洲不再忍氣吞聲",
+      "url": "https://www.dw.com/zh-hant/德語媒體面對中美霸凌-歐洲不再忍氣吞聲/a-80192342",
+      "thumbnail": null,
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-10T14:33:27.505Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "中央經濟工作會議定調2027：就業躍升為最大關切，二十一大前把「擾動降到最低」",
+      "url": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/e7e5/live/2c361ab0-f553-11f1-8195-9b194497d3ab.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T11:19:33.549Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "梁傑財之死讓未成年人司法量刑問題成為焦點",
+      "url": "https://cn.nytimes.com/usa/20261211/subway-attack-liang-jiecai-family-court/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/10/multimedia/10met-subway-minors-tzjh/10met-subway-minors-tzjh-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T03:44:28+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "德語媒體：川普在斷送美國的領袖地位",
+      "url": "https://www.dw.com/zh-hant/德語媒體川普在斷送美國的領袖地位/a-80004952",
+      "thumbnail": "https://static.dw.com/image/79987789_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-11-20T15:06:52.434Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "紐約中國移民廚師梁傑財遇害案，目前已知的細節",
+      "url": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-08T19:14:29.820Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "黃仁勛稱將重塑英偉達海外業務，以防範走私",
+      "url": "https://cn.nytimes.com/technology/20261211/nvidia-ceo-jensen-huang-hearing/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-bhkp/10biz-huang-hearing-bhkp-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T02:54:24+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "對華貿易逆差破千億 德國出口連續下滑敲響警鐘",
+      "url": "https://www.dw.com/zh-hant/對華貿易逆差破千億-德國出口連續下滑敲響警鐘/a-80180650",
+      "thumbnail": "https://static.dw.com/image/69237524_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-09T13:16:19.058Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "艾森科特成為以色列新總理 將如何改變這個國家？",
+      "url": "https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T06:50:50.647Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "為什麼中國電動汽車在歐洲如此受歡迎",
+      "url": "https://cn.nytimes.com/business/20261209/leapmotor-stellantis-fiat-ev-china/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/08/multimedia/08biz-europe-ev-01-bzph/08biz-europe-ev-01-bzph-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-08T18:45:58+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "從遭母猴遺棄到收獲全球寵愛 日本小獼猴Punch病逝",
+      "url": "https://www.dw.com/zh-hant/從遭母猴遺棄到收獲全球寵愛-日本小獼猴punch病逝/a-80200225",
+      "thumbnail": "https://static.dw.com/image/80199086_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T13:09:06.167Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "加迪‧艾森科特：從將軍到以色列總理",
+      "url": "https://www.dw.com/zh-hant/加迪艾森科特從將軍到以色列總理/a-80162033",
+      "thumbnail": "https://static.dw.com/image/80197182_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T09:00:32.693Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "消息人士：大眾公司高層就「在歐洲使用中國軟體」一事爆發嚴重分歧",
+      "url": "https://www.dw.com/zh-hant/消息人士大眾公司高層就在歐洲使用中國軟體一事爆發嚴重分歧/a-80169405",
+      "thumbnail": "https://static.dw.com/image/65368230_602.jpeg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-08T13:47:41.092Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "長平觀察：CGTN ，你可恥！",
+      "url": "https://www.dw.com/zh-hant/長平觀察cgtn-你可恥/a-79337988",
+      "thumbnail": "https://static.dw.com/image/56457892_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-09-19T11:39:37.235Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "德語媒體：張國清——從上海走向權力中心？",
+      "url": "https://www.dw.com/zh-hant/德語媒體張國清從上海走向權力中心/a-80182570",
+      "thumbnail": null,
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-09T15:14:37.335Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "德語媒體：從珠海航展看中國軍力",
+      "url": "https://www.dw.com/zh-hant/德語媒體從珠海航展看中國軍力/a-80169973",
+      "thumbnail": null,
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-08T14:35:53.76Z",
+      "meta": "DW 德國之聲中文"
+    }
+  ]
+}

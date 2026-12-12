@@ -1,0 +1,414 @@
+{
+  "id": "paper",
+  "name": "報紙新聞",
+  "updated_at": "2026-12-12T12:57:28+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "最不孝順的3生肖！脾氣差又愛自私 連自己生活都顧不好",
+      "url": "https://udn.com/news/story/7268/9935778",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/12/35605270.png&M=1&wm=5_ai_wm1.png&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T10:29:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "黃仁勳對中國「天真到令人驚訝」 余茂春：輝達找「他」當CEO吧",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5670471",
+      "thumbnail": "https://img.ltn.com.tw/Upload/business/page/800S/2026/12/11/5670471_1_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T07:36:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "《 甄嬛傳》搬進台北101！foodpanda推聯名特調68折 王彩樺扮華妃超入戲",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002810-260404",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-12/330/20261212002811.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T19:55:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "雲林驗票結束 張嘉郡律師：遺憾結果未翻轉、建議提選舉無效訴訟",
+      "url": "https://udn.com/news/story/125082/9936287",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/12/35606044.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T14:55:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "比爾蓋茲看不下去黃仁勳復職！罕見開砲全說了",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5670627",
+      "thumbnail": "https://img.ltn.com.tw/Upload/business/page/800S/2026/12/12/phpj1NiUe.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T11:08:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "單獨協防台灣僅10％！若同時開戰「美民意先救韓國」 矽盾成反效果",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002274-260408",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-12/330/20261212002275.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T15:35:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "學霸隱居山林 葉丙成曝楊理博為許多孩子奉獻青春：有辜負國家栽培？",
+      "url": "https://udn.com/news/story/7266/9935646",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/12/35605045.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T08:09:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "雲林縣長驗票Day6》今將落幕！173票差距能否翻盤 藍綠屏息以待",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670545",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/12/5670545_1_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T08:47:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "廈門新機場明年啟用 預留金門專用航廈 力推「一個機場兩地共用」",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002351-260409",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-12/330/20261212002352_20261212172910.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T17:22:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "行天宮對面人行道疑驚傳「男女活春宮」 錄影民眾超嗨…警方要查了",
+      "url": "https://udn.com/news/story/7317/9935824",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/12/35605311.png&M=2&s=Y&x=0&y=0&sw=1228&sh=722&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T10:17:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "2度回頭砸超商！中和惡夫妻不爽 滾燙茶葉蛋整鍋潑店員",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5670461",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/11/5670461_2_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T06:14:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "美116歲女人瑞登全球最長壽寶座 長壽祕訣簡單到令人意外",
+      "url": "https://www.chinatimes.com/realtimenews/20261212001525-260408",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-12/330/20261212001616.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T11:29:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "張嘉郡不提選舉無效訴訟！尊重驗票結果：與劉建國一起為雲林打拚",
+      "url": "https://udn.com/news/story/125082/9936354",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/12/35606159.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T16:12:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "綠基層整軍》賴清德明晚宴請19選將 沈伯洋將到場",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670556",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/12/5670556_1_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T09:58:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "確定致癌8飲食習慣 餐桌上很常見 加工肉、生淡水魚全中",
+      "url": "https://www.chinatimes.com/realtimenews/20261212001894-260418",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-12/330/20261212001900.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T13:41:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "獨／華航證實將停賣免稅品 常客惋惜、空服員大讚德政",
+      "url": "https://udn.com/news/story/7241/9936258",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/12/35605970.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T14:17:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "台灣人看傻！全球81城市房租PK 新竹第4低、大台北排名也曝光",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5670459",
+      "thumbnail": "https://img.ltn.com.tw/Upload/business/page/800S/2026/12/11/phpWdGXZk.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T07:38:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "快訊》張嘉郡：不提選舉無效訴訟 與劉建國一起為雲林打拚",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002393-260407",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-12/330/20261212002394.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T16:29:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "新北中和驚悚車禍！女子路中攔車突橫躺 遭多輛轎車輾過不治",
+      "url": "https://udn.com/news/story/7320/9935676",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/12/35605083.png&M=1&s=Y&x=0&y=0&sw=684&sh=456&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T08:44:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "驚悚！中和女子半夜任意攔車 橫躺路中央遭12車輾斃",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5670576",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/12/5670576_2_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T10:04:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "戴錫欽退出議長選舉內幕？親曝徵詢議員過程：並非完全沒機會",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002218-260407",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-12/330/20261212002219.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T15:12:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "陸宣布：廈門翔安機場1月21日開始營運 定位「兩岸交流門戶機場」",
+      "url": "https://udn.com/news/story/7331/9935884",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/12/35605376.jpg&M=1&s=Y&x=0&y=0&sw=1167&sh=778&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T10:42:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "47萬噸垃圾山堆在大里 「移山」成何欣純上任指標挑戰",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5670454",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/11/5670454_1_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T06:34:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "新北敬老愛心卡2027年中換二代卡 免申請、免跑區公所",
+      "url": "https://www.chinatimes.com/realtimenews/20261210004280-260405",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-10/330/20261210004317.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-10T17:56:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "影／夫妻超商怒砸茶葉蛋鍋燙傷店員 中和警火速逮人",
+      "url": "https://udn.com/news/story/7320/9935467",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/12/35604794.jpg&M=1&s=Y&x=0&y=0&sw=1081&sh=721&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T00:20:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "賴總統點將》強化美菲台軍事合作 退伍空軍中將盧建中接任駐菲公使",
+      "url": "https://def.ltn.com.tw/article/breakingnews/5670593",
+      "thumbnail": "https://img.ltn.com.tw/Upload/def/page/800S/2026/12/12/phpo9vF5l.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T09:38:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "花蓮縣長驗票結束 游淑貞仍勝出",
+      "url": "https://www.chinatimes.com/newspapers/20261212000485-260107",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-12/330/B08A00_P_04_02.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T04:10:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "500元運動幣5萬份要抽了！「揮汗有禮」12月22日開抽 網見方式傻眼",
+      "url": "https://udn.com/news/story/7005/9935943",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/12/35605494.jpg&M=1&s=Y&x=0&y=16&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T11:22:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "美光勞資戰鬧僵、工會絕食逼協商 胡采蘋重話質疑：桃產總到底想要什麼？",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5670705",
+      "thumbnail": "https://img.ltn.com.tw/Upload/business/page/800S/2026/12/12/phpaokF9t.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T11:58:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "台灣都用「登頂」？   內政部尷尬了   總統府新聞稿也用「攻頂」",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002502-260407",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-12/330/20261212002505.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T17:18:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "廢除非核家園公投過關 核四前廠長問：為什麼核四就不能重啓？",
+      "url": "https://udn.com/news/story/125092/9935301",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35604668.jpg&M=1&s=Y&x=0&y=0&sw=1198&sh=799&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T23:04:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "「人在做神在看」行天宮對面男女激烈交疊影像網瘋傳 警方要查了",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5670616",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/12/php4ymsvP.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T10:36:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "陰謀論四起！塞爾維亞大爆炸「時機過於巧合」 網友質疑與以色列有關",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002544-260408",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-12/330/20261212002562.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T17:25:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "畢書盡開撕老東家李亞明！提前解約跳槽索尼 法院判賠3378萬元",
+      "url": "https://udn.com/news/story/7321/9935176",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35604472.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T21:09:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "雲林驗票完成！劉建國陣營統計仍勝173票 律師建議張嘉郡提「選舉無效」",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670884",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/12/5670884_4_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T15:10:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "桃園敬老卡明年擴大！各區農會商品也能買 龜山苦茶油入列",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002304-260421",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-12/330/20261212002305.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T15:53:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "「花蓮真的需要改變」 驗票結束張峻深夜吐心聲：一定堅持到底",
+      "url": "https://udn.com/news/story/125082/9935668",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/12/35605072.jpg&M=1&s=Y&x=0&y=0&sw=1080&sh=720&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T08:39:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "去年祭拜共諜吳石挨批敵我不分 鄭麗文今年再受邀已讀不回",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670634",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/12/phpEvt9oZ.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T11:05:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "整張臉都動過刀！男星自爆整形2大恐怖後遺症 一下雨就痠痛",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002403-260404",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-12/330/20261212002404.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T17:13:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "藍海饌無預警停業！老闆驚傳失聯 員工發公告自救、團購主慘賠百萬",
+      "url": "https://udn.com/news/story/7270/9935741",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/12/35605211.png&M=1&s=Y&x=0&y=0&sw=956&sh=637&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T10:05:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "坦然接受敗選！張嘉郡表態「不提選舉無效」 喊話劉建國珍惜鄉親託付",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5670944",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/12/5670944_1_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T16:16:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "驗票追回逾120票  張峻律師團揪4大選務異常  19日前提選舉無效",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002070-260407",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-12/330/20261212002071.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T14:52:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "國際油價重挫、美股電子盤黑翻紅 台指期夜盤戰37K",
+      "url": "https://udn.com/news/story/7255/9935173",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/26/35557078.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T21:04:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "「藍海饌」驚傳老闆跑了！官網停用 員工發公告自救",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5670449",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/11/phpAP38D9.png",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T06:06:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "張嘉郡宣布不提選舉無效訴訟 劉建國：將主動致電",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002596-260407",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-12/330/20261212002597.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T17:34:00+08:00",
+      "meta": "中時新聞網"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "trends",
+  "name": "Google 熱搜",
+  "updated_at": "2026-12-12T12:57:56+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "油價",
+      "url": "https://www.google.com/search?q=%E6%B2%B9%E5%83%B9",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6Pxn7UOXc0Mjc7SL4WnWuY-Jmy0P2HU90PP8IP967GmrOP3nLdlRTnIPfCCs",
+      "score": 2000,
+      "score_label": "2000+ 次搜尋",
+      "time": "Sat, 12 Dec 2026 03:30:00 -0800",
+      "meta": "汽機車族快看！下週國內油價宣布了 中油震撼宣布「繼續做這事」"
+    },
+    {
+      "title": "xsmb",
+      "url": "https://www.google.com/search?q=xsmb",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbhMG2QK-aNRsDh4JOqweQpk8E9FT7Ys-hUT2x1BkU1w2_xfv394PGj-SKmgs",
+      "score": 2000,
+      "score_label": "2000+ 次搜尋",
+      "time": "Sat, 12 Dec 2026 03:30:00 -0800",
+      "meta": "kết quả xổ số 500 ngày gần đây nhất"
+    },
+    {
+      "title": "超車",
+      "url": "https://www.google.com/search?q=%E8%B6%85%E8%BB%8A",
+      "thumbnail": null,
+      "score": 1000,
+      "score_label": "1000+ 次搜尋",
+      "time": "Sat, 12 Dec 2026 04:40:00 -0800",
+      "meta": null
+    },
+    {
+      "title": "67",
+      "url": "https://www.google.com/search?q=67",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDiz2QTqf3S3vs1Xctfwn94km7f8T4k0bKTo36uAGjEyN1wcdTMPuO4peIONo",
+      "score": 1000,
+      "score_label": "1000+ 次搜尋",
+      "time": "Sat, 12 Dec 2026 03:40:00 -0800",
+      "meta": "Eamonn Holmes: Tributes continue to pour in for 'national treasure'"
+    },
+    {
+      "title": "紐約",
+      "url": "https://www.google.com/search?q=%E7%B4%90%E7%B4%84",
+      "thumbnail": null,
+      "score": 1000,
+      "score_label": "1000+ 次搜尋",
+      "time": "Sat, 12 Dec 2026 03:20:00 -0800",
+      "meta": null
+    },
+    {
+      "title": "美國 協 防 台灣",
+      "url": "https://www.google.com/search?q=%E7%BE%8E%E5%9C%8B%20%E5%8D%94%20%E9%98%B2%20%E5%8F%B0%E7%81%A3",
+      "thumbnail": null,
+      "score": 500,
+      "score_label": "500+ 次搜尋",
+      "time": "Sat, 12 Dec 2026 04:10:00 -0800",
+      "meta": null
+    },
+    {
+      "title": "persija jakarta vs bali united",
+      "url": "https://www.google.com/search?q=persija%20jakarta%20vs%20bali%20united",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJfyroe3g5DSWp1kSQzRn22ZRnrsTcNkYx2VoJ2FAI9hsJI8TlbGjkyf3aWPQ",
+      "score": 200,
+      "score_label": "200+ 次搜尋",
+      "time": "Sat, 12 Dec 2026 04:00:00 -0800",
+      "meta": "Susunan Pemain Persija vs Bali United, Amat dan Mamut Jadi Starter"
+    },
+    {
+      "title": "雞蛋",
+      "url": "https://www.google.com/search?q=%E9%9B%9E%E8%9B%8B",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjloPb5w_w8MSUFco_DrsBJFUK6sJAD0io_eWTx0e4mJrJmdEwvH2WWH7GjV4",
+      "score": 200,
+      "score_label": "200+ 次搜尋",
+      "time": "Sat, 12 Dec 2026 04:00:00 -0800",
+      "meta": "蛋供不應求 農業部：明年擬增進口2萬隻蛋雞種雞"
+    },
+    {
+      "title": "自強號列車",
+      "url": "https://www.google.com/search?q=%E8%87%AA%E5%BC%B7%E8%99%9F%E5%88%97%E8%BB%8A",
+      "thumbnail": null,
+      "score": 200,
+      "score_label": "200+ 次搜尋",
+      "time": "Sat, 12 Dec 2026 03:50:00 -0800",
+      "meta": null
+    },
+    {
+      "title": "國民年金",
+      "url": "https://www.google.com/search?q=%E5%9C%8B%E6%B0%91%E5%B9%B4%E9%87%91",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpmuwR-AwtJWk5qRfPog6CID3azQXsjRe99legpdKufxn6bTA9Z_mTrk883GU",
+      "score": 200,
+      "score_label": "200+ 次搜尋",
+      "time": "Sat, 12 Dec 2026 03:40:00 -0800",
+      "meta": "國民年金欠費掌握八大重點！10年補繳期限、A與B式給付、保費補助及退休前查詢流程- 房產新聞"
+    }
+  ]
+}

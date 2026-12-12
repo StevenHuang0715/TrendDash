@@ -1,0 +1,234 @@
+{
+  "id": "tv",
+  "name": "電視新聞",
+  "updated_at": "2026-12-12T12:57:30+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "消費券來了！現金「放大2倍」　12/18全台民眾都可領",
+      "url": "https://news.tvbs.com.tw/life/4063744",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a1a939-9e35-7106-af74-484eaebae7f9.jpg?w=1067&h=600&t=16x9&wp=l,t&c=0,683,6500,4339&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "新北夫妻大鬧超商！疑不滿找錢用丟的 竟端茶葉蛋鍋潑店員",
+      "url": "https://news.ebc.net.tw/news/society/585146",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/11/1797026425_50931.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T22:20:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "雲林驗票今將結束！沈富雄4字預言結果　點名「這人」站不住腳",
+      "url": "https://news.tvbs.com.tw/politics/4064161",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a267a1-3935-7cd9-9045-2ed568d42bb1.jpg?w=1067&h=600&t=16x9&c=0,0,770,433&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "新北離奇死亡車禍！女子遭12輛車連續輾過 倒臥路中亡",
+      "url": "https://news.ebc.net.tw/news/society/585166",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/12/1797067166_58507.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T09:02:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "高公局喊「內線開最高速限免讓道」遭轟鼓勵龜車！被炎上急改口",
+      "url": "https://news.tvbs.com.tw/local/4064266",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a26883-de90-7097-85d5-001d8f511589.jpg?w=1067&h=600&t=16x9&c=0,0,800,450&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "今彩539第115299期 頭獎4注中獎",
+      "url": "https://news.ebc.net.tw/news/living/585147",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/11/1797028190_94523.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T22:27:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "1男3女去清境！他被拒同房只能睡車上　結局曝光全網力挺",
+      "url": "https://news.tvbs.com.tw/life/3193582",
+      "thumbnail": "https://news-images.tvbs.com.tw/legacy/img/upload/2026/05/02/20260502151504-2a7a31d2.jpg?w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "新北女「躺車道」遭12車輾斃！最後詭異身影曝 4駕駛到案",
+      "url": "https://news.ebc.net.tw/news/society/585202",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/12/1797076668_79274.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T12:15:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "高雄加油站廁所驚見女屍！婦進去2小時無聲息　員工破門嚇傻",
+      "url": "https://news.tvbs.com.tw/local/4064199",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a267fd-c5ed-7ab4-99c0-5dc38955b875.jpg?w=1067&h=600&t=16x9&wp=r,b&c=0,245,1477,1076&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "日本小猴Punch猝逝！飼育員哭喊加油 搶救過程曝光",
+      "url": "https://news.ebc.net.tw/news/world/585214",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/12/1797093620_51915.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T13:48:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "中和女清晨「路中央攔車」 視線昏暗遭12輛車接連撞輾慘死",
+      "url": "https://news.tvbs.com.tw/local/4064178",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a267d7-a891-7a5e-b139-bac18c87e52c.jpg?w=1067&h=600&t=16x9&wp=l,b&c=293,221,1360,821&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "嘉義縣水上村長驗票結果變了 他+1票追平「並列最高票」",
+      "url": "https://news.ebc.net.tw/news/politics/585140",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/11/1797020398_95196.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T20:57:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "雲林縣長驗票綠營稱差距173票 　張嘉郡律師抓選務瑕疵擬告無效",
+      "url": "https://news.tvbs.com.tw/politics/4064235",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a26904-2b28-7645-8421-886637eb1166.png?w=1067&h=600&t=16x9&wp=r,t&c=367,61,1547,725&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "老公加班壓力大要「免前戲充電」她秒點頭 一票人羨慕了",
+      "url": "https://news.ebc.net.tw/news/living/585183",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/12/1797070997_59019.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T11:10:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "大胃王千千無預警宣布「新身分」　阿翰真心告白狂讚她：女性YTR中EQ 最高",
+      "url": "https://news.tvbs.com.tw/entertainment/variety/4064083",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a264d2-189c-710a-8d9e-7b6410b323ef.jpg?w=1067&h=600&t=16x9&c=0,0,1920,1080&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "冬天總算要來了！首波冷氣團恐這天報到 低溫恐探13度",
+      "url": "https://news.ebc.net.tw/news/living/585255",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/12/1797097278_17852.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T17:47:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "快訊／張嘉郡宣布不提選舉無效：攜手劉建國為雲林打拚",
+      "url": "https://news.tvbs.com.tw/politics/4064361",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a26956-53d1-7ac0-83a2-c23aa36a1a59.png?w=1067&h=600&t=16x9&wp=l,t&c=305,114,1485,778&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "雲林縣長驗票進度達88.4%！地院估12日出結果",
+      "url": "https://news.ebc.net.tw/news/politics/585141",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/11/1797022083_15800.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T21:46:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "載具放上網！台男1天「被刷上百萬」崩潰傻了",
+      "url": "https://news.tvbs.com.tw/life/3093569",
+      "thumbnail": "https://news-images.tvbs.com.tw/legacy/img/upload/2026/01/06/20260106100835-253b432f.jpg?w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "畢書盡決裂恩師解約喊「不懂中文」遭打臉  一審被判賠3378萬",
+      "url": "https://news.ebc.net.tw/news/society/585177",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/12/1797070141_20522.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T10:18:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "寧波工廠惡火釀3死33傷！工人衣燒毀逃生畫面曝",
+      "url": "https://news.ebc.net.tw/news/world/585143",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/11/1797024442_36109.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T21:34:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "新北女遭12車輾斃「原本要去吃喜酒」！兄看監視器認出她",
+      "url": "https://news.ebc.net.tw/news/society/585266",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/12/1797101747_98197.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T19:03:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "台中18歲男騎士猛撞左轉車 人騰空撞破車窗沒心跳",
+      "url": "https://news.ebc.net.tw/news/society/585144",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/11/1797025155_19953.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T21:52:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "LINE偷看訊息也要收費！「無痕預覽」開放試用 網怒：不要太蕭貪",
+      "url": "https://news.ebc.net.tw/news/living/585162",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/12/1797064242_14109.png",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-12T08:30:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "台中議員選舉驗票完成 豐原、后里選區落選頭未翻盤",
+      "url": "https://news.ebc.net.tw/news/politics/585148",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/11/1797028352_92177.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-11T22:30:00+08:00",
+      "meta": "東森新聞"
+    }
+  ]
+}
