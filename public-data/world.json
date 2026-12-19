@@ -1,0 +1,324 @@
+{
+  "id": "world",
+  "name": "國際新聞",
+  "updated_at": "2026-12-19T11:13:34+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
+      "url": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/f07c/live/83e4a600-fae9-11f1-83aa-1be806eb3ef7.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T14:11:09.569Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "「沒必要當炮灰」：中國AI企業為何不願使用國產晶片",
+      "url": "https://cn.nytimes.com/business/20261217/china-nvidia-ai-chips/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/16/business/16biz-nw-chips/16biz-nw-chips-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-17T01:57:27+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "「美方不支持台灣地區領導人的想法和舉動」？華盛頓：北京錯誤引述",
+      "url": "https://www.dw.com/zh-hant/美方不支持台灣地區領導人的想法和舉動華盛頓北京錯誤引述/a-80261224",
+      "thumbnail": "https://static.dw.com/image/79987702_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T10:18:25.65Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "中國企業為何聘請非洲年輕人打電子遊戲「代跑刀」？",
+      "url": "https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T01:21:24.851Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "還原梁傑財之死：短短六分鐘內究竟發生了什麼？",
+      "url": "https://cn.nytimes.com/usa/20261218/jacky-liang-subway-attack-encounter/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/18/multimedia/17met-subway-ticktock-print/17met-subway-ticktock-mjtq-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-17T17:37:58+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "「強烈危機感」 ：日本修訂防務戰略 大幅增加國防預算",
+      "url": "https://www.dw.com/zh-hant/強烈危機感-日本修訂防務戰略-大幅增加國防預算/a-80262001",
+      "thumbnail": "https://static.dw.com/image/80261401_602.jpeg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T12:36:03.733Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "美國國會通過法案禁售中國汽車至2042年",
+      "url": "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T07:24:24.262Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "盧特尼克在國會接受「拷問」，為晶片被走私至中國辯解",
+      "url": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-01-phqb/17c-lutnick-01-phqb-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T02:19:34+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "鴻海旗下工廠傳「晶片失竊」 近百顆英偉達晶片疑流向中國",
+      "url": "https://www.dw.com/zh-hant/鴻海旗下工廠傳晶片失竊-近百顆英偉達晶片疑流向中國/a-80262741",
+      "thumbnail": null,
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T13:59:37.088Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "取締上議院、權力下放與火車票價：貝安德的英國十年計劃都有哪些內容",
+      "url": "https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5f40/live/d0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T07:45:32.543Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "北京對「習川會」高度評價，但現實情況更為複雜",
+      "url": "https://cn.nytimes.com/world/20261217/china-trump-xi-dinner-g20/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-china-readout-lpkz/15g20-live-china-readout-lpkz-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-17T01:49:26+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "德語媒體：川普错失良機",
+      "url": "https://www.dw.com/zh-hant/德語媒體川普错失良機/a-80263168",
+      "thumbnail": null,
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T14:45:31.202Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "你身體內住著其他人的細胞，它們如何影響你的健康？",
+      "url": "https://www.bbc.com/zhongwen/articles/cm0ev02wly1wo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/56d4/live/16e9dfb0-f928-11f1-8195-9b194497d3ab.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-17T00:23:20.675Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "美商務部長：預計黃樂將因英偉達醜聞被起訴",
+      "url": "https://cn.nytimes.com/usa/20261218/alice-huang-indictment-nvidia-lutnick-blanche/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T01:59:13+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "長平觀察：習近平「很偉大」，黎智英仍被關押",
+      "url": "https://www.dw.com/zh-hant/長平觀察習近平很偉大黎智英仍被關押/a-80261236",
+      "thumbnail": null,
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T10:32:47.454Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
+      "url": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T08:45:45.087Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "黃仁勛承認與其他外國女性有婚外情，再次引發質疑",
+      "url": "https://cn.nytimes.com/usa/20261216/nvidia-chief-affairs-testimony/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-intel-nvidia-kbfg/15dc-intel-nvidia-kbfg-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-16T04:41:35+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "澎湃新聞揭露病豬宰銷產業鏈遭刪文 食安信任危機疊加政務信任危機",
+      "url": "https://www.dw.com/zh-hant/澎湃新聞揭露病豬宰銷產業鏈遭刪文-食安信任危機疊加政務信任危機/a-80252678",
+      "thumbnail": "https://static.dw.com/image/16596502_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-17T12:33:54.901Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入",
+      "url": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/4eb7/live/ddd8b700-fa49-11f1-b462-6bbda1ac84cb.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T13:06:20.296Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "中國模式威脅全球經濟？習近平以自由貿易捍衛者自居",
+      "url": "https://cn.nytimes.com/business/20261217/china-trade-exports-g20/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-g20-china-01-ghqv/16dc-g20-china-01-ghqv-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-17T01:56:10+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "德國參議院表決：成立工作組評估取締AFD的依據",
+      "url": "https://www.dw.com/zh-hant/德國參議院表決成立工作組評估取締afd的依據/a-80263545",
+      "thumbnail": "https://static.dw.com/image/80261692_602.jpeg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T15:27:31.121Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "Nvidia黃仁勳國會承認與更多外籍人士有過性關係，包含一名台灣女性",
+      "url": "https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-17T06:51:36.253Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "達賴喇嘛年近90歲，流亡藏人對族群命運感到焦慮",
+      "url": "https://cn.nytimes.com/world/20250616/dalai-lama-age-birthday-tibet/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2025/06/10/multimedia/00int-india-dalai-lama-01-cglq-hppromo/00int-india-dalai-lama-01-cglq-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2025-06-16",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "路透：華為擬明年將AI晶片出貨量翻番，存儲晶片短缺成瓶頸",
+      "url": "https://www.dw.com/zh-hant/路透華為擬明年將ai晶片出貨量翻番存儲晶片短缺成瓶頸/a-80262275",
+      "thumbnail": "https://static.dw.com/image/79300550_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T13:27:32.044Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "梁傑財紐約遇襲致死：涉案青少年不認罪",
+      "url": "https://www.bbc.com/zhongwen/articles/cmqx5njlzl55o/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-15T06:17:36.914Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "美國卡晶片，中國控制稀土和機器人",
+      "url": "https://cn.nytimes.com/business/20261216/us-china-trade-war-chips-robots/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/16/multimedia/16Biz-China-Tech-Controls-01-tqfz/16Biz-China-Tech-Controls-01-tqfz-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-16T02:54:47+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "劍指中國製造：美國國會將通過《2026年聯網汽車安全法案》",
+      "url": "https://www.dw.com/zh-hant/劍指中國製造美國國會將通過2026年聯網汽車安全法案/a-80253689",
+      "thumbnail": "https://static.dw.com/image/47002327_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-17T13:37:58.047Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "為何兩名被控謀殺梁傑財的紐約青少年，可能面臨截然不同的命運？",
+      "url": "https://www.bbc.com/zhongwen/articles/cm868d77yldlo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-09T04:25:15.794Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "「我們都是Jacky」：紐約人在悲痛與憤怒中送別梁傑財",
+      "url": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-service/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-ledeall-01-zlkf/18met-funeral-ledeall-01-zlkf-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T01:08:15+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "陳吉寧落馬之謎：AI路線之爭還是習近平多疑？",
+      "url": "https://www.dw.com/zh-hant/陳吉寧落馬之謎ai路線之爭還是習近平多疑/a-80220803",
+      "thumbnail": "https://static.dw.com/image/80034136_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-14T14:01:50.298Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "「成癮性設計」：歐盟對TikTok處以天價罰款",
+      "url": "https://www.dw.com/zh-hant/成癮性設計歐盟對tiktok處以天價罰款/a-80253506",
+      "thumbnail": "https://static.dw.com/image/75249096_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-17T12:56:29.839Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "新聞自由組織：中國依舊是全球監禁記者人數最多的國家",
+      "url": "https://www.dw.com/zh-hant/新聞自由組織中國依舊是全球監禁記者人數最多的國家/a-80248658",
+      "thumbnail": "https://static.dw.com/image/80194699_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-17T09:58:00.833Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "德語媒體：G20峰會 歐洲人只能充當配角",
+      "url": "https://www.dw.com/zh-hant/德語媒體g20峰會-歐洲人只能充當配角/a-80231286",
+      "thumbnail": null,
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-15T14:59:05.323Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "德語媒體：中美博弈正是歐洲的機會",
+      "url": "https://www.dw.com/zh-hant/德語媒體中美博弈正是歐洲的機會/a-80255031",
+      "thumbnail": null,
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-17T14:07:12.513Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "德語媒體：英偉達會成為川普的噩夢嗎？",
+      "url": "https://www.dw.com/zh-hant/德語媒體英偉達會成為川普的噩夢嗎/a-80221513",
+      "thumbnail": null,
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-14T14:57:10.892Z",
+      "meta": "DW 德國之聲中文"
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "id": "paper",
+  "name": "報紙新聞",
+  "updated_at": "2026-12-19T11:13:25+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "最年輕30歲！李四川公布小內閣 民眾黨秘書長周榆修任副市長",
+      "url": "https://udn.com/news/story/125082/9950391",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/19/35627822.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T15:06:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "日經：川賴通話破局原因曝 日方憂心掉入習近平陷阱出手勸阻台灣",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5677530",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/19/phpICfj2R.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T11:11:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "李四川小內閣名單出爐！周榆修任副市長 劉和然新職曝光",
+      "url": "https://www.chinatimes.com/realtimenews/20261219002293-260407",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-19/330/20261219002294.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T15:16:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "揪「鄭麗君關係戶」 王鴻薇成功刪除促轉基金會3281萬",
+      "url": "https://udn.com/news/story/6656/9949780",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/19/35626715.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T08:37:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "美國宣布47實體列晶片管制黑名單！12家台企及個人入列",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5677471",
+      "thumbnail": "https://img.ltn.com.tw/Upload/business/page/800S/2026/12/19/phpOG73SW.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T07:35:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "台人遭日餐廳拒接待「拿保溫瓶要熱水」惹議 導遊：每團都有",
+      "url": "https://www.chinatimes.com/realtimenews/20261218001763-260405",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-18/330/20261218001780.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T09:50:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "美商務部將全球47個實體列入黑名單！台灣10家企業、2名個人上榜",
+      "url": "https://udn.com/news/story/6811/9949807",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/19/35626752.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T09:14:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "林沛祥轟納稅錢替殺警凶手辯護！高中生反嗆「這句話」網讚爆",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677404",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/18/phpkkHieI.png",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T05:53:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "勞保年金要漲了！「這9年」請領通通有 一年多拿1.4萬、入帳時間一次看",
+      "url": "https://www.chinatimes.com/realtimenews/20261219000024-260410",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-11-26/330/20261126003159.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T05:00:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "蔣萬安公布第一波小內閣人事 延攬綠、白營人才 也向新北借將",
+      "url": "https://udn.com/news/story/125082/9949822",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/19/35626770.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T09:32:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "耶誕週穩接財氣！雨揚：3生肖爽收獎金貴人、2生肖錢包跟著鼓",
+      "url": "https://ent.ltn.com.tw/news/breakingnews/5677446",
+      "thumbnail": "https://img.ltn.com.tw/Upload/ent/page/800S/2026/12/18/phpUC1oCG.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T05:56:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "必比登名店創辦人遭控性侵未成年 被害人發聲還原恐怖經過",
+      "url": "https://www.chinatimes.com/realtimenews/20261219002723-260402",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-19/330/20261219002730_20261219180113.png",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T18:02:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "日經揭「川賴通話」破局內幕！日本出手勸阻 台灣另送密函給川普",
+      "url": "https://udn.com/news/story/6809/9949779",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/19/35626714.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T08:37:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "賴總統點將》「空軍悍將」月底屆齡退伍 顏有賢是老共「頭痛人物」",
+      "url": "https://def.ltn.com.tw/article/breakingnews/5677592",
+      "thumbnail": "https://img.ltn.com.tw/Upload/def/page/800S/2026/12/19/phpAGqJKn.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T10:26:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "兩款國造新巡防艦明年命名下水 後續艦2500億估117年分開編列建案",
+      "url": "https://www.chinatimes.com/realtimenews/20261219002287-260417",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-19/330/20261219002288.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T15:17:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "黃仁勳婚外情對象黃樂上海現身！遭禁止離境 知情人士：已被中共拋棄",
+      "url": "https://udn.com/news/story/125066/9949952",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/19/35627007.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T10:42:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "離婚藍正龍3年！49歲周幼婷「擺攤賣包包近況曝光」 親揭私下真實一面",
+      "url": "https://ent.ltn.com.tw/news/breakingnews/5677381",
+      "thumbnail": "https://img.ltn.com.tw/Upload/ent/page/800S/2026/12/18/5677381_2.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T21:25:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "台電戶外工作人員「全身包緊緊」遭疑涉國安 當事人氣炸將提告",
+      "url": "https://www.chinatimes.com/realtimenews/20261219002076-260405",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-19/330/20261219002096.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T14:11:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "最大震度5強！日本北海道外海規模7.2地震 搖晃範圍遍及東北、關東",
+      "url": "https://udn.com/news/story/6812/9949348",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/18/35626234.png&M=1&s=Y&x=0&y=0&sw=774&sh=516&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T21:26:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "嘉中生集結挺師「反霸凌」 校門口出現6花圈讚「百年校訓」",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5677600",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/19/5677600_2_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T10:44:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "劉世芳挺警政署 秀數據反擊發言奇特",
+      "url": "https://www.chinatimes.com/newspapers/20261219000463-260106",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-19/330/B06A00_P_05_02.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T04:10:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "真的拿保溫瓶裝熱水？日螃蟹店拒接台灣客引熱議 導遊曝實情：每團都會",
+      "url": "https://udn.com/news/story/7266/9949916",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/19/35626969.png&M=1&s=Y&x=0&y=0&sw=1264&sh=843&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T11:06:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "川普說台灣生產的晶片是「中國製造」！一句話引爆爭議",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5677504",
+      "thumbnail": "https://img.ltn.com.tw/Upload/business/page/800S/2026/12/19/phpI02PJE.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T08:54:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "手機跳「螢幕共享」快拔SIM卡！存款慘被搬空 警教4招保命",
+      "url": "https://www.chinatimes.com/realtimenews/20261219001339-260405",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-19/330/20261219001342.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T10:21:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "希拉蕊：兩大因素讓習近平遲未犯台 輝達事件拉響美國「十級警報」",
+      "url": "https://udn.com/news/story/6813/9949563",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/18/35626436.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T23:35:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "「瑤池金母」再出重手！今天幾乎砍光這檔載板股",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5677356",
+      "thumbnail": "https://img.ltn.com.tw/Upload/business/page/800S/2026/12/18/5677356_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T20:51:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "北車「黃色大招牌」紅到韓國 台人秒懂：進去會失心瘋",
+      "url": "https://www.chinatimes.com/realtimenews/20261219001776-260405",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-19/330/20261219001798.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T12:29:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "李四川小內閣布局 侯團隊逾半留任",
+      "url": "https://udn.com/news/story/7323/9949578",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/18/35626456.jpg&M=1&s=Y&x=0&y=0&sw=1138&sh=758&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T00:06:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "台灣人活網程度嚇到全世界！瘋玩這「點點點」遊戲 戰果留言笑翻",
+      "url": "https://news.ltn.com.tw/news/novelty/breakingnews/5676981",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/18/phpkVmifn.png",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T05:55:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "屏東萬巒金獎圖書館重建逾3年半 明年春節後有望開館",
+      "url": "https://www.chinatimes.com/realtimenews/20261218003738-260421",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-18/330/20261218003739.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T17:19:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "選前承諾花蓮普發2萬元 游淑貞拚3月發放、至少一半在地消費",
+      "url": "https://udn.com/news/story/7328/9950368",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/19/35627751.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T14:46:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "深圳峰會內幕》二戰同盟入和平宣言? 美提「中華民國」中方知難而退",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5677377",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/18/5677377_1_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T21:24:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "習近平會說英語！川普憶海湖莊園「蛋糕時刻」 驚爆當時沒翻譯",
+      "url": "https://www.chinatimes.com/realtimenews/20261219001463-260409",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-19/330/20261219001464.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T11:00:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "春節前領紅包過好年 普發萬元最快1月26日入帳",
+      "url": "https://udn.com/news/story/6656/9949495",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/18/35626061.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T02:40:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "國民黨團+盧秀燕對抗鄭麗文1人 沈富雄：藍委命快沒了",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5677440",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/18/phpiAU91s.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T05:50:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "蔣萬安挖角陳其邁人馬！劉建邦證實選後接1通電話 北上原因曝光",
+      "url": "https://www.chinatimes.com/realtimenews/20261219001940-260407",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-19/330/20261219001941.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T13:11:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "「沙丘3」大陸試映場突取消 傳甜茶劇中造型觸動中共敏感地雷",
+      "url": "https://udn.com/news/story/7332/9949393",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/18/35626302.jpg&M=1&s=Y&x=240&y=0&sw=837&sh=558&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T22:02:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "地主不在家就種整排芒果樹他辯美化環境 法官：套袋是等收成",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5677532",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2026/12/19/5677532_1_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T09:55:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "2028總統大選 國民黨適合誰來出戰？萬人網路投票結果曝",
+      "url": "https://www.chinatimes.com/realtimenews/20261218004748-260407",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-18/330/20261218004749.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T23:57:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "父親復職後她變和氣了！彭博揭黃仁勳女兒躋身輝達權力核心 儼然接班人",
+      "url": "https://udn.com/news/story/125066/9949956",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/19/35627013.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T10:44:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "健康網》溫差大猝死風險增！醫提醒起床慢3拍、保暖3部位",
+      "url": "https://health.ltn.com.tw/article/breakingnews/5677009",
+      "thumbnail": "https://img.ltn.com.tw/Upload/health/page/800/2026/12/18/php0KnHjU.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T19:40:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "賴清德國防大學演講  連上將也被點名！吳子嘉脫口爆大實話",
+      "url": "https://www.chinatimes.com/realtimenews/20261219001859-260407",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-19/330/20261219001911.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T14:30:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "影／殺警二審逆轉逃死 網友號召全台警車鳴笛抗議 凃二姊現身聲援",
+      "url": "https://udn.com/news/story/7321/9950179",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/19/35627416.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T12:51:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "納瓦洛掀搶人戰 龍續約成功",
+      "url": "https://sports.ltn.com.tw/news/paper/1782777",
+      "thumbnail": "https://img.ltn.com.tw/Upload/sports/page/800S/2026/12/19/phpO6TYHO.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T05:30:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "粉絲應援 野生劉宇寧台灣街頭趴趴走",
+      "url": "https://www.chinatimes.com/newspapers/20261218000717-260112",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2026-12-18/330/BBC100_P_05_02.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T04:10:00+08:00",
+      "meta": "中時新聞網"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "trends",
+  "name": "Google 熱搜",
+  "updated_at": "2026-12-19T11:13:50+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "油價",
+      "url": "https://www.google.com/search?q=%E6%B2%B9%E5%83%B9",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUHlg__4mf54xP28toJZgiLhFHtryIlxEKkuCaMx_WYl0AEh-RRVdpw-LWKV0",
+      "score": 2000,
+      "score_label": "2000+ 次搜尋",
+      "time": "Sat, 19 Dec 2026 02:50:00 -0800",
+      "meta": "國內下週油價出爐了！汽機車族注意 中油驚爆「市場憂原油供應中斷」"
+    },
+    {
+      "title": "雨",
+      "url": "https://www.google.com/search?q=%E9%9B%A8",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHBkV2yvgoE6iMDG1qWyp9Qg5skflRsgT5raqfV-69M7pj2SEjwP-gsdKovP8",
+      "score": 2000,
+      "score_label": "2000+ 次搜尋",
+      "time": "Sat, 19 Dec 2026 01:50:00 -0800",
+      "meta": "北北基桃7縣市大雨特報！越晚雨越大 恐一路下到明天"
+    },
+    {
+      "title": "吳子嘉",
+      "url": "https://www.google.com/search?q=%E5%90%B3%E5%AD%90%E5%98%89",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO5HkWF9-wqqMy1vL7Od7pFPNsYwityvLqS71F_FW0OYAcO2vBU6OJD7HhTOg",
+      "score": 500,
+      "score_label": "500+ 次搜尋",
+      "time": "Sat, 19 Dec 2026 02:40:00 -0800",
+      "meta": "賴清德糾正違規「竟遭3少年持棍暴打」送醫！他挖出「震撼1事」揭人格特質"
+    },
+    {
+      "title": "白冰冰",
+      "url": "https://www.google.com/search?q=%E7%99%BD%E5%86%B0%E5%86%B0",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuXeSUpXhBmFnph76Bp9LZyMc-1MXJk84LbonqsMPYQgP1XgdMtWuzm-jaSkM",
+      "score": 500,
+      "score_label": "500+ 次搜尋",
+      "time": "Sat, 19 Dec 2026 01:20:00 -0800",
+      "meta": "不藏了！白冰冰突驚爆公開蔡小虎一生摯愛：疼惜她比自己生命還重要"
+    },
+    {
+      "title": "蘋果",
+      "url": "https://www.google.com/search?q=%E8%98%8B%E6%9E%9C",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7e2XqXKT3zueV3ZRx3xB-WcVVq2hvfj4g0VMG_MLSjEOyTIOtLD0VkzdGo9s",
+      "score": 200,
+      "score_label": "200+ 次搜尋",
+      "time": "Sat, 19 Dec 2026 02:40:00 -0800",
+      "meta": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks"
+    },
+    {
+      "title": "請告訴我桃園機場第一航廈吸菸室漏水事件以及桃機公司回應的最新消息",
+      "url": "https://www.google.com/search?q=%E8%AB%8B%E5%91%8A%E8%A8%B4%E6%88%91%E6%A1%83%E5%9C%92%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%80%E8%88%AA%E5%BB%88%E5%90%B8%E8%8F%B8%E5%AE%A4%E6%BC%8F%E6%B0%B4%E4%BA%8B%E4%BB%B6%E4%BB%A5%E5%8F%8A%E6%A1%83%E6%A9%9F%E5%85%AC%E5%8F%B8%E5%9B%9E%E6%87%89%E7%9A%84%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuIKsp4J3HpmNfIo_jAXByXHQu-fRNY8gDawDaBPXwd8pvz_XCd32qlTSiH2c",
+      "score": 200,
+      "score_label": "200+ 次搜尋",
+      "time": "Sat, 19 Dec 2026 02:30:00 -0800",
+      "meta": "用不到一年！桃機第三航廈淹水遭諷「國際碼頭」 官方致歉曝原因"
+    },
+    {
+      "title": "請說明央行最新升息半碼以及鬆綁房市管制的詳細內容與影響。",
+      "url": "https://www.google.com/search?q=%E8%AB%8B%E8%AA%AA%E6%98%8E%E5%A4%AE%E8%A1%8C%E6%9C%80%E6%96%B0%E5%8D%87%E6%81%AF%E5%8D%8A%E7%A2%BC%E4%BB%A5%E5%8F%8A%E9%AC%86%E7%B6%81%E6%88%BF%E5%B8%82%E7%AE%A1%E5%88%B6%E7%9A%84%E8%A9%B3%E7%B4%B0%E5%85%A7%E5%AE%B9%E8%88%87%E5%BD%B1%E9%9F%BF%E3%80%82",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZwXKVWAHlPz7YMo9IILF3Ji6LZyLzWJcQ7R6gXguFnPcIl7mFciGVpwal3L8",
+      "score": 200,
+      "score_label": "200+ 次搜尋",
+      "time": "Sat, 19 Dec 2026 01:20:00 -0800",
+      "meta": "定存族有福了！公股銀跟進央行升息12／21起存款利率全面調升- 金融"
+    },
+    {
+      "title": "飛彈",
+      "url": "https://www.google.com/search?q=%E9%A3%9B%E5%BD%88",
+      "thumbnail": null,
+      "score": 200,
+      "score_label": "200+ 次搜尋",
+      "time": "Sat, 19 Dec 2026 01:10:00 -0800",
+      "meta": null
+    },
+    {
+      "title": "車勝元",
+      "url": "https://www.google.com/search?q=%E8%BB%8A%E5%8B%9D%E5%85%83",
+      "thumbnail": null,
+      "score": 100,
+      "score_label": "100+ 次搜尋",
+      "time": "Sat, 19 Dec 2026 02:00:00 -0800",
+      "meta": null
+    },
+    {
+      "title": "高雄聖誕生活節",
+      "url": "https://www.google.com/search?q=%E9%AB%98%E9%9B%84%E8%81%96%E8%AA%95%E7%94%9F%E6%B4%BB%E7%AF%80",
+      "thumbnail": null,
+      "score": 100,
+      "score_label": "100+ 次搜尋",
+      "time": "Sat, 19 Dec 2026 01:50:00 -0800",
+      "meta": null
+    }
+  ]
+}

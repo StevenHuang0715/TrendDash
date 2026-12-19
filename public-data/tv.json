@@ -1,0 +1,234 @@
+{
+  "id": "tv",
+  "name": "電視新聞",
+  "updated_at": "2026-12-19T11:13:27+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "川普稱台灣晶片「中國製造」　法新社：似暗示台灣屬中國",
+      "url": "https://news.tvbs.com.tw/world/4067445",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a28b6f-d9f8-7c6a-b969-d93a3c75c3dc.jpg?w=1067&h=600&t=16x9&wp=l,t&c=0,52,1324,797&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "快訊／日本北海道7.2強震！最大震度5強",
+      "url": "https://news.ebc.net.tw/news/world/586368",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/18/1797628060_42026.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T21:02:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "涉吸金9.3億！「ZONE Wallet」負責人潛逃　11幹部聲押禁見",
+      "url": "https://news.tvbs.com.tw/local/4066945",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a28640-25bd-7c41-998e-484f9ee73537.jpg?w=1067&h=600&t=16x9&wp=r,b&c=0,0,1920,1080&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "ZONE Wallet爆9.3億吸金案「近300人受害」 主嫌潛逃出境",
+      "url": "https://news.ebc.net.tw/news/society/586336",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/18/1797620412_82337.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T21:51:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "算中蔣萬安連任！命理師卜卦2028總統運　預言賴清德結局",
+      "url": "https://news.tvbs.com.tw/politics/4067478",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a28bfa-5c64-7bba-9fb0-763ef4de7ec3.jpg?w=1067&h=600&t=16x9&wp=l,t&c=0,0,2475,1392&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "女子闖國道「遭4車輾過」屍散滿地！ 死者身分曝光",
+      "url": "https://news.ebc.net.tw/news/society/586409",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/19/1797677386_94605.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T10:59:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "35歲男照顧好友「5歲女兒」　18年後竟與她步入禮堂",
+      "url": "https://news.tvbs.com.tw/world/3021389",
+      "thumbnail": "https://news-images.tvbs.com.tw/legacy/img/upload/2025/10/20/20251020154929-11da3eb5.jpg?w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "普發現金1萬怎麼領？5大領取方式一次看 最快1月26日入帳",
+      "url": "https://news.ebc.net.tw/news/living/586331",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/18/1797618622_65215.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T19:11:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "「Apple詐騙簡訊」流竄！受害者暴增　7百萬血汗錢沒了",
+      "url": "https://news.tvbs.com.tw/local/4067001",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a286c9-fb90-7391-ae3a-e68d01f10968.png?w=1067&h=600&t=16x9&wp=r,t&c=4,0,964,540&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "獨家／檢舉59次！農會騎樓宵夜攤 36年營業劃句點",
+      "url": "https://news.ebc.net.tw/news/living/586350",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/18/1797623675_96351.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T21:46:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "普發一萬何時領？最快1/26入帳、ATM與郵局領現時間及資格一覽",
+      "url": "https://news.tvbs.com.tw/life/4065664",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a278d5-e6bd-7d06-b252-1f19f4142ed1.jpg?w=1067&h=600&t=16x9&c=0,0,1200,675&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "UBA台師大球員車禍亡！搶救2天宣告不治 隊友悲慟哀悼",
+      "url": "https://news.ebc.net.tw/news/society/586430",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/19/1797687541_23662.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T13:49:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "天氣／入冬最強冷空氣來襲！低溫急探8度　聖誕節還有一波",
+      "url": "https://news.tvbs.com.tw/life/4067484",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a28c0c-4106-75d2-9a9c-054eda99cdb6.png?w=1067&h=600&t=4x3&c=0,23,742,580&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "工作3年員工 揭情侶湯屋「最常聽到聲音」答案超乎意外",
+      "url": "https://news.ebc.net.tw/news/living/586385",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/19/1797668437_71310.png",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T08:20:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "八大津貼調漲！最高月增4875元　申請、補助金額一次看",
+      "url": "https://news.tvbs.com.tw/life/4066955",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a26ec6-8f0a-77ce-9e94-03762f0d6db9.jpg?w=1067&h=600&t=16x9&wp=l,t&c=5,0,4288,2409&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "情侶泡湯真的會聽到害羞聲？湯屋員工揭真實內幕",
+      "url": "https://news.ebc.net.tw/news/living/586349",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/18/1797623504_48630.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T13:43:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "賴清德電2少校　他揭11年前往事！親眼見馬英九訓「21顆星星」",
+      "url": "https://news.tvbs.com.tw/politics/4067271",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a28862-7897-7408-8566-404824ea5e38.jpg?w=1067&h=600&t=16x9&wp=r,b&c=0,0,1705,959&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "快訊／日本7.2強震國家警報大響 台灣氣象署急發海嘯消息",
+      "url": "https://news.ebc.net.tw/news/living/586370",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/18/1797628817_48103.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T21:24:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "台中每年都領錢？普發5萬拋「年領1.25萬」　何欣純表態了",
+      "url": "https://news.tvbs.com.tw/politics/4067490",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a28bf7-78d6-7808-8a55-7755af2955ac.jpg?w=1067&h=600&t=16x9&wp=l,t&c=0,0,2731,1536&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "技嘉尾牙請到華莎！林宥嘉、告五人也在名單上 網笑喊「我無償去掃廁所」",
+      "url": "https://news.ebc.net.tw/news/living/586415",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/19/1797680305_55469.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T11:41:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "獨家／不堪高利貸逼債 道院樓上母與4歲女雙亡",
+      "url": "https://news.ebc.net.tw/news/society/586335",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/18/1797620387_76515.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T20:27:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "台股震盪劇烈！尹大滿預測「2027台灣人財運」4字斷言要守住",
+      "url": "https://ent.ebc.net.tw/buzz/504818",
+      "thumbnail": "https://img-star.ebc.net.tw/ebcstar/news/2026/12/18/1797629744_36889.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T21:45:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "台灣人攻下50多國 活網程度嚇瘋全世界",
+      "url": "https://news.ebc.net.tw/news/living/586438",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/19/1797684511_50482.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-19T14:33:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "軍艦起火釀1死2傷！艦隊指揮部發聲：全力配合調查",
+      "url": "https://news.ebc.net.tw/news/society/586355",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/18/1797625396_32123.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T20:18:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "日本裸男毒駕亂撞搶劫 釀10人死傷！下場出爐",
+      "url": "https://news.ebc.net.tw/news/world/586345",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/18/1797621424_47224.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-18T22:05:00+08:00",
+      "meta": "東森新聞"
+    }
+  ]
+}
