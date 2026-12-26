@@ -1,0 +1,234 @@
+{
+  "id": "tv",
+  "name": "電視新聞",
+  "updated_at": "2026-12-26T17:07:14+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "上次是2年前！陽明山今晚有望降雪　「3階段交管」一次看",
+      "url": "https://news.tvbs.com.tw/local/4070860",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2b09a-6aed-7b3b-95b0-23d58d8a2c12.jpg?w=1067&h=600&t=16x9&wp=l,t&c=0,59,908,570&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "宏都拉斯傳想與台灣復交 外交部：願續推動交流合作",
+      "url": "https://news.ebc.net.tw/news/world/587584",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/26/1798273723_56794.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T08:21:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "不是盧秀燕？王金平點名他成藍營太陽　鬆口「2028最好人選」",
+      "url": "https://news.tvbs.com.tw/politics/4070744",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a234d0-d530-7063-babf-69c9b00a6fd6.jpg?w=1067&h=600&t=16x9&wp=l,t&c=2,0,2269,1275&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "台88線遊覽車追撞砂石車！駕駛重傷不治、8乘客受傷",
+      "url": "https://news.ebc.net.tw/news/society/587648",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/26/1798297778_95896.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T17:23:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "快訊／雄獅旅遊爆資安事件　重訊證實：部分系統遭「異常存取」",
+      "url": "https://news.tvbs.com.tw/money/4070902",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2b0f5-2120-7b60-8ee4-c53d249a7b03.jpg?w=1067&h=600&t=16x9&c=0,51,600,389&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "真發了！郭哲榮宣布「雞排+珍奶」1/22免費領 地點曝光",
+      "url": "https://news.ebc.net.tw/news/business/587619",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/26/1798286828_33912.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T12:44:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "耶誕出門買禮物竟永別！門把掛湯匙釀悲劇？韓3兄妹葬身火窟",
+      "url": "https://news.tvbs.com.tw/world/4070963",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2b160-fa4e-7ee1-b2ff-0afd1c3bf70f.jpg?w=1067&h=600&t=4x3&c=5,0,605,450&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "陽明山有望降雪！北市警曝「3階段交管」未掛雪鏈禁行",
+      "url": "https://news.ebc.net.tw/news/living/587625",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/26/1798290154_92172.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T13:11:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "才閃兵被離婚！38歲男星爆財務危機　請司機竟哭窮繳不出房貸",
+      "url": "https://news.tvbs.com.tw/entertainment/music/4070849",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2b08d-4c00-7537-bad7-e1fda1375a35.jpg?w=1067&h=600&t=16x9&wp=l,t&c=0,63,2048,1215&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "國防部突PO「ㄅㄊㄨㄍㄏ」密碼 台灣人秒看懂",
+      "url": "https://news.ebc.net.tw/news/politics/587615",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/26/1798286338_16696.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T12:13:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "吳國寶當選副議長！愛妻竟是本土女星　深夜吐真實心聲",
+      "url": "https://news.tvbs.com.tw/entertainment/music/4070893",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2b0d8-15b2-74ed-8fac-33b2bf2432c3.jpg?w=1067&h=600&t=16x9&c=0,121,2607,1587&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "台大醫院年輕醫師搶救3天亡 院方回應了",
+      "url": "https://news.ebc.net.tw/news/society/587611",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/26/1798284498_62514.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T11:46:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "快訊／台大住院醫師男宿自傷案　搶救3日不治",
+      "url": "https://news.tvbs.com.tw/life/4070839",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2b071-c1d8-78ed-a58b-06c26f95754b.jpg?w=1067&h=600&t=16x9&wp=l,t&c=0,0,4032,2268&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "台大住院醫師「渾身血」倒男宿！聖誕夜搶救不治 警介入",
+      "url": "https://news.ebc.net.tw/news/society/587637",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/26/1798293673_72850.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T14:05:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "快訊／台中后豐大橋傳墜橋！男墜4樓高河床無生命跡象　吊掛急搶救",
+      "url": "https://news.tvbs.com.tw/local/4070933",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2b135-bd0d-7378-b4ce-4e2c5f97a0e4.jpg?w=1067&h=600&t=16x9&wp=l,b&c=0,0,1706,960&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "專家示警「寒流正在路上」 最冷時間點這時才到！",
+      "url": "https://news.ebc.net.tw/news/living/587590",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/26/1798275495_27771.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T09:05:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "「想幹掉我？」嬰猛踢走避孕器　42歲母崩潰：擋不住啊",
+      "url": "https://news.tvbs.com.tw/life/1395438",
+      "thumbnail": "https://news-images.tvbs.com.tw/legacy/img/upload/2020/09/13/20200913163832-54122a24.jpg?w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "快訊／休旅車自撞牆壁 雪隧一度回堵2公里",
+      "url": "https://news.ebc.net.tw/news/society/587595",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/26/1798278304_36882.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T09:46:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "16歲少女激戰63歲老翁！她嗨到一半突「全身抽搐」暴斃",
+      "url": "https://news.tvbs.com.tw/world/2610597",
+      "thumbnail": "https://news-images.tvbs.com.tw/legacy/img/upload/2024/09/06/20240906193615-ca5bdce8.jpg?w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "捲收賄案退黨！徐永明宣佈「加入民眾黨」嘆：民進黨變得模糊而陌生",
+      "url": "https://news.ebc.net.tw/news/politics/587612",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/26/1798285589_16125.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T11:50:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "開鍘！民眾黨彰化議員張雪如「跑票挺藍」中評會今除名",
+      "url": "https://news.ebc.net.tw/news/politics/587663",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/26/1798301318_45004.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T16:18:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "賈永婕遭抵制！她34萬大單轉新光三越「一塊都不想讓101賺」",
+      "url": "https://ent.ebc.net.tw/buzz/505025",
+      "thumbnail": "https://img-star.ebc.net.tw/ebcstar/news/2026/12/26/1798299735_79437.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T17:49:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "國1聯結車撞護欄！高公局成立緊急應變小組 回堵逾2公里",
+      "url": "https://news.ebc.net.tw/news/society/587583",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/26/1798272296_71839.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T08:09:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "李珠珢爆熱戀！車侑城曬送花疑認愛 網揪10大曖昧線索",
+      "url": "https://ent.ebc.net.tw/buzz/505014",
+      "thumbnail": "https://img-star.ebc.net.tw/ebcstar/news/2026/12/26/1798273579_39100.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T09:27:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "寒流發威！太平山下雪了 大台北、宜花山區防大雨",
+      "url": "https://news.ebc.net.tw/news/living/587582",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/26/1798272255_19871.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T08:07:00+08:00",
+      "meta": "東森新聞"
+    }
+  ]
+}

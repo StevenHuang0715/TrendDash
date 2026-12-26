@@ -1,0 +1,324 @@
+{
+  "id": "world",
+  "name": "國際新聞",
+  "updated_at": "2026-12-26T17:07:19+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "荷蘭法院宣布禁售Meta智慧眼鏡",
+      "url": "https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-25T09:56:28.286Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "梁傑財之死令我最難以釋懷的一點",
+      "url": "https://cn.nytimes.com/opinion/20261224/liang-jiecai-jacky-language/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/24/multimedia/23ko-qjck/23ko-qjck-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-25T04:14:25+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "聖誕兩日停火結束，基輔遭導彈襲擊致11人受傷",
+      "url": "https://www.dw.com/zh-hant/聖誕兩日停火結束基輔遭導彈襲擊致11人受傷/a-80297644",
+      "thumbnail": null,
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T10:24:41.694Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂",
+      "url": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T05:51:10.547Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "新疆MERS病例令國際社會擔憂，這裡是我們已知的信息",
+      "url": "https://cn.nytimes.com/china/20261223/mers-cases-china-symptoms-virus/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/22/world/22china-virus/22china-virus-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-23T02:24:21+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "「不知道下班後能否平安回家」 德國鐵路員工遇襲事件激增",
+      "url": "https://www.dw.com/zh-hant/不知道下班後能否平安回家-德國鐵路員工遇襲事件激增/a-80297624",
+      "thumbnail": null,
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T09:37:38.23Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "《哈利波特》電視劇首播：比電影更忠於原著，卻少了魔力？",
+      "url": "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T06:31:54.925Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "2026年最值得關注的25部電影",
+      "url": "https://cn.nytimes.com/culture/20261223/notable-movies-2026-spider-man-backrooms/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/c23films/c23films-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-23T04:37:39+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "芬蘭擊落疑似俄導彈　兩天後通報領空再次遭侵",
+      "url": "https://www.dw.com/zh-hant/芬蘭擊落疑似俄導彈兩天後通報領空再次遭侵/a-80297649",
+      "thumbnail": "https://static.dw.com/image/80296045_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T10:18:18.266Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
+      "url": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-25T07:43:37.887Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "美國企業擔心中國會再次切斷稀土供應",
+      "url": "https://cn.nytimes.com/business/20261224/us-manufacturers-rare-earths-china/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-rare-earths-01-jgbh/00biz-rare-earths-01-jgbh-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-24T01:54:27+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "立場轉變？芬蘭與挪威領導人和普丁通電話",
+      "url": "https://www.dw.com/zh-hant/立場轉變芬蘭與挪威領導人和普丁通電話/a-79777069",
+      "thumbnail": "https://static.dw.com/image/79776921_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-10-27T13:58:42.183Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
+      "url": "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-25T07:16:18.897Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "《沙丘3》中國首映取消，服裝靈感源自達賴喇嘛「踩雷」？",
+      "url": "https://cn.nytimes.com/china/20261221/dune-part-three-china-canceled/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/19/multimedia/19cul-dune-china-lgbt/19cul-dune-china-lgbt-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-21",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "北極大國博弈：歐盟尋求新戰略",
+      "url": "https://www.dw.com/zh-hant/北極大國博弈歐盟尋求新戰略/a-79278453",
+      "thumbnail": "https://static.dw.com/image/79265711_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-09-15T14:22:13.854Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "中國遊客微信談「海參崴是中國領土」遭俄羅斯罰款：一座城市的歷史與現實",
+      "url": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-25T10:08:52.161Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "中國時隔11年再現MERS病例：三例確診，一人死亡",
+      "url": "https://cn.nytimes.com/china/20261222/china-mers-disease-virus-cases/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-china-mers-kwfv/21xp-china-mers-kwfv-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-21T23:53:48+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "美艦現身古巴近海 古巴小學生練習防空避難",
+      "url": "https://www.dw.com/zh-hant/美艦現身古巴近海-古巴小學生練習防空避難/a-80298354",
+      "thumbnail": "https://static.dw.com/image/80297302_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T15:06:59.134Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "從叫聲獨特的企鵝，到「像泰勒絲」的昆蟲：認識2026年前不為人知的物種",
+      "url": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/079d/live/afeaca20-fee2-11f1-83aa-1be806eb3ef7.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T05:21:50.534Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "美國接管委內瑞拉：「准殖民」、交易和被遺忘的民主",
+      "url": "https://cn.nytimes.com/world/20261224/venezuela-trump-maduro-rodriguez-oil/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/21/multimedia/00dc-venezuela-TOP1-hjcw/00dc-venezuela-TOP1-hjcw-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-23T17:55:04+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "從削減經費到施壓媒體 AfD上台後公民社會如何抵抗？",
+      "url": "https://www.dw.com/zh-hant/從削減經費到施壓媒體-afd上台後公民社會如何抵抗/a-80298303",
+      "thumbnail": "https://static.dw.com/image/80164706_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-26T14:40:09.615Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
+      "url": "https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/31c2/live/d5cd15b0-0039-11f2-9235-edd8aa5f59ac.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-25T08:26:49.806Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "美中將貿易休戰期延長至明年7月",
+      "url": "https://cn.nytimes.com/business/20261224/us-china-trade-truce-extended/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-trade-gbht/23dc-trade-gbht-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-24T00:49:19+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "川普说數周內決定是否動武 古巴稱已高度戰備",
+      "url": "https://www.dw.com/zh-hant/川普说數周內決定是否動武-古巴稱已高度戰備/a-80295738",
+      "thumbnail": "https://static.dw.com/image/76815500_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-25T12:52:45.607Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
+      "url": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-24T00:19:24.740Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "時報旅行版編輯部精選：2026年最愛旅遊目的地",
+      "url": "https://cn.nytimes.com/travel/20261224/best-places-trips-vacations-2026/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/23/multimedia/c24places/c24places-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-24T04:52:53+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "川普改口稱將簽晶片法案 中國回應「必將堅決反制」",
+      "url": "https://www.dw.com/zh-hant/川普改口稱將簽晶片法案-中國回應必將堅決反制/a-80295500",
+      "thumbnail": "https://static.dw.com/image/80229011_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-25T11:29:54.591Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "佳節當前 美國太空總署分享「聖誕樹」星團影像",
+      "url": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-25T00:22:44.065Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "圖片中的2026年",
+      "url": "https://cn.nytimes.com/world/20261223/year-in-pictures/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/20/multimedia/2026-yip-february-01-jhkm/2026-yip-february-01-jhkm-thumbLarge-v2.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-24T04:58:32+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "只談和平 不提普丁：德國前總理施羅德聖誕講話引爭議",
+      "url": "https://www.dw.com/zh-hant/只談和平-不提普丁德國前總理施羅德聖誕講話引爭議/a-80295363",
+      "thumbnail": "https://static.dw.com/image/79583352_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-25T11:18:10.273Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "Z世代的抗議浪潮讓莫迪和梅爾茨傷透腦筋？",
+      "url": "https://www.dw.com/zh-hant/z世代的抗議浪潮讓莫迪和梅爾茨傷透腦筋/video-80277719",
+      "thumbnail": "https://static.dw.com/image/80278675_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-25T09:45:55.089Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "衰老，你害怕嗎？",
+      "url": "https://www.dw.com/zh-hant/衰老你害怕嗎/video-80203357",
+      "thumbnail": "https://static.dw.com/image/79478666_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-25T08:37:17.823Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "德語單詞為什麼這麼長？",
+      "url": "https://www.dw.com/zh-hant/德語單詞為什麼這麼長/video-80280023",
+      "thumbnail": "https://static.dw.com/image/66261353_602.png",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-24T13:24:54.786Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "德國聖誕集市改播AI音樂",
+      "url": "https://www.dw.com/zh-hant/德國聖誕集市改播ai音樂/video-80287434",
+      "thumbnail": "https://static.dw.com/image/80240980_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-23T14:44:17.384Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "外籍看護、台灣僱主 同時上街抗議什麼？",
+      "url": "https://www.dw.com/zh-hant/外籍看護台灣僱主-同時上街抗議什麼/video-80283093",
+      "thumbnail": "https://static.dw.com/image/80282962_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-23T05:17:45.848Z",
+      "meta": "DW 德國之聲中文"
+    }
+  ]
+}
