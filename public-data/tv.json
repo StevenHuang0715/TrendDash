@@ -1,0 +1,234 @@
+{
+  "id": "tv",
+  "name": "電視新聞",
+  "updated_at": "2027-01-02T17:40:36+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "影音／逆向撞碎機車奪兩命還爽跨年　台積電工程師情侶慘死輪下",
+      "url": "https://news.tvbs.com.tw/local/4074300",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2d55d-4ee3-78f5-83cb-88aebf0d1def.jpg?w=1067&h=600&t=16x9&wp=r,b&c=0,0,1920,1080&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "心碎！台積電情侶遭逆向撞死 兩星期前剛拍完婚紗",
+      "url": "https://news.ebc.net.tw/news/society/588830",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2027/01/02/1798917003_72021.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T19:13:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "9縣市冷破10℃！下週迎寒流下探7度　最冷2天、回暖時間曝",
+      "url": "https://news.tvbs.com.tw/life/4074142",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2d438-a5f7-750a-8e8a-e79ccef316c9.jpg?w=1067&h=600&t=16x9&c=0,0,3648,2052&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "伊朗最高領袖顧問賈立里命喪美以空襲 曾任核談判代表",
+      "url": "https://news.ebc.net.tw/news/world/588809",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2027/01/02/1798904029_24825.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T15:31:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "陪蕭美琴訪歐掛彩！林佳龍臉部瘀青、眼周紅腫　親揭受傷原因",
+      "url": "https://news.tvbs.com.tw/politics/4074289",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2d54e-9eb1-795c-bc85-65927a016285.jpg?w=1067&h=600&t=16x9&wp=l,t&c=0,0,4082,2296&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "慟！「王后病逝」年僅40歲 2027元旦證實了",
+      "url": "https://news.ebc.net.tw/news/world/588815",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2027/01/02/1798907151_70467.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T16:37:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "不是香港腳！男大生脫鞋臭爆「腳底像蟲蛀」　醫：亂抹藥沒用",
+      "url": "https://news.tvbs.com.tw/health/4074294",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2d55c-0996-75ef-8cf4-840cd989ff71.jpg?w=1067&h=600&t=16x9&c=0,122,1216,806&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "美以再襲伊朗 總統裴澤斯基安矢言祭「毀滅性」反擊",
+      "url": "https://news.ebc.net.tw/news/world/588827",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2027/01/02/1798915352_28611.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T18:40:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "白宮曝伊朗暗殺陰謀！穆傑塔巴下令殺川普　家人、高官也遭鎖定",
+      "url": "https://news.tvbs.com.tw/world/4074315",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2d591-2037-70a3-98b6-bb4df691264f.jpg?w=1067&h=600&t=16x9&wp=l,t&c=0,263,4748,2934&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "108萬津貼飛了？月領5000元卡183天門檻！4類人怒轟",
+      "url": "https://news.ebc.net.tw/news/living/588813",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2027/01/02/1798905227_76870.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T16:11:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "伊朗報復轟美軍第五艦隊！稱摧毀通訊雷達　嗆美以自取滅亡",
+      "url": "https://news.tvbs.com.tw/world/4074305",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2d56b-1663-70ac-86ee-3fdc896e44fd.jpg?w=1067&h=600&t=16x9&wp=l,t&c=0,121,4256,2515&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "泰國「危險7日」 新年前3天交通事故奪109命",
+      "url": "https://news.ebc.net.tw/news/world/588800",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2027/01/02/1798902791_38199.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T15:04:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "14萬長輩「不用繳健保費」！免申請正式上路　每年省近萬元",
+      "url": "https://news.tvbs.com.tw/life/4074139",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2d435-4564-7974-b1bf-e14cfafd7b9b.png?w=1067&h=600&t=16x9&wp=r,t&c=0,44,657,414&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "林佳龍返台爆意外！臉貼膠布、眼周瘀青紅腫 原因曝光",
+      "url": "https://news.ebc.net.tw/news/politics/588818",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2027/01/02/1798909163_65723.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T17:01:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "又見空亡卦！示警AI釀股市崩盤　命理師曝「台灣難逃」：要你命",
+      "url": "https://news.tvbs.com.tw/life/4074259",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a2d4fe-885f-787e-9210-a5d6446b11a2.jpg?w=1067&h=600&t=16x9&wp=l,t&c=0,64,973,611&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "2027空亡卦？命理師示警「趁你病要你命」台灣慎防這災",
+      "url": "https://news.ebc.net.tw/news/living/588822",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2027/01/02/1798913383_47529.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T18:10:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "不滿手機被沒收！陸高中生午休闖辦公室弒師　網竟直呼：大快人心",
+      "url": "https://news.tvbs.com.tw/china/4074358",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a1e39e-7cf2-707d-acb0-52f2b8367bad.jpg?w=1067&h=600&t=16x9&wp=l,t&c=0,0,4993,2809&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "川普證實了！美、以發動大規模空襲 伊朗多地傳爆炸聲",
+      "url": "https://news.ebc.net.tw/news/world/588743",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2027/01/02/1798877622_71563.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T08:18:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "兩蔣遷葬掀戰火！陳水扁嗆蔣萬安「驗DNA」：不是家屬就閉嘴",
+      "url": "https://news.tvbs.com.tw/politics/4074145",
+      "thumbnail": "https://news-images.tvbs.com.tw/api/v1/image/01a24986-3a98-7346-8e7e-a7f39612e8db.jpg?w=1067&h=600&t=16x9&wp=r,t&c=0,0,2729,1535&w=264&h=148",
+      "score": null,
+      "score_label": null,
+      "time": null,
+      "meta": "TVBS"
+    },
+    {
+      "title": "台積電情侶遭撞亡！母淚崩「好恨」逆向車主冷漠態度曝",
+      "url": "https://news.ebc.net.tw/news/society/588844",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2027/01/02/1798921907_85929.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T21:06:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "新／行天宮捷運站外隨機攻擊 警包圍壓制逮人",
+      "url": "https://news.ebc.net.tw/news/society/588829",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2027/01/02/1798916320_90668.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T18:59:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "賴總統：普發現金1萬元 春節前就能領到",
+      "url": "https://news.ebc.net.tw/news/politics/588817",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2027/01/02/1798908823_59188.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T16:53:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "違規超車逆向撞死人 台積電工程師情侶雙亡",
+      "url": "https://news.ebc.net.tw/news/society/588825",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2027/01/02/1798914362_63252.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T19:05:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "跨年邀蔣萬安！賈永婕還原「2句漏音」：我聽得很清楚",
+      "url": "https://news.ebc.net.tw/news/politics/588748",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2027/01/02/1798879243_87343.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T08:40:00+08:00",
+      "meta": "東森新聞"
+    },
+    {
+      "title": "12度低溫！女童寒風中穿薄衣踩球表演 網轟「虐童」",
+      "url": "https://news.ebc.net.tw/news/society/588750",
+      "thumbnail": "https://img.news.ebc.net.tw/EbcNews/news/2027/01/02/1798879666_29779.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T09:19:00+08:00",
+      "meta": "東森新聞"
+    }
+  ]
+}

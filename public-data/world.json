@@ -1,0 +1,324 @@
+{
+  "id": "world",
+  "name": "國際新聞",
+  "updated_at": "2027-01-02T17:40:42+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "美國以色列對伊朗新一輪攻擊：中東戰火重燃，目前已知什麼？",
+      "url": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T16:12:34.177Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "習近平黨內清洗給中國帶來日益嚴重的風險",
+      "url": "https://cn.nytimes.com/opinion/20261230/china-purges-xi-jinping/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/30/multimedia/30gewirtz-pfqk/30gewirtz-pfqk-thumbLarge-v2.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-30T04:02:45+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "美以重啟對伊朗打擊 最高領袖生死不明",
+      "url": "https://www.dw.com/zh-hant/美以重啟對伊朗打擊-最高領袖生死不明/a-80334822",
+      "thumbnail": "https://static.dw.com/image/80334501_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T09:50:02.637Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "特朗普稱「大規模攻擊」伊朗將持續至「全部軍事目標達成」",
+      "url": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/d260/live/69f2eed0-06c1-11f2-bcdd-2d50b06c43b3.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T15:43:56.934Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "馬斯克如何蒸餾Anthropic的人工智慧並被「抓包」",
+      "url": "https://cn.nytimes.com/technology/20261231/ai-elon-musk-spacex-anthropic-openai/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-31T04:54:09+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "伊朗禁止油輪停靠海灣港口 中俄譴責美以打擊",
+      "url": "https://www.dw.com/zh-hant/伊朗禁止油輪停靠海灣港口-中俄譴責美以打擊/a-80335242",
+      "thumbnail": "https://static.dw.com/image/76209419_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T13:22:12.921Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "美國為何禁止銷售中國汽車？",
+      "url": "https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-01T06:00:16.976Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "一段婚外情的開始：黃仁勛、黃樂與中國獲取晶片的管道",
+      "url": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-china-ai-chips/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-31T00:37:16+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "以色列指伊朗研發化學武器 伊朗稱其為新戰爭找藉口",
+      "url": "https://www.dw.com/zh-hant/以色列指伊朗研發化學武器-伊朗稱其為新戰爭找藉口/a-80143694",
+      "thumbnail": "https://static.dw.com/image/79863662_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-05T08:06:54.213Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "習近平新年賀詞  冀台灣同胞參與「兩岸和平發展」學者：對台論述轉趨「懷柔」",
+      "url": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-31T15:58:46.375Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "間諜美人計？女律師被指在北京授意下接近美駐華外交官",
+      "url": "https://cn.nytimes.com/china/20261231/china-spying-wilmerhale-lawyer/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/11/25/multimedia/00dc-spying-2-wvhq/00dc-spying-2-wvhq-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-31T02:47:41+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "古巴「直接威脅」美國國安？川普空襲理由遭質疑",
+      "url": "https://www.dw.com/zh-hant/古巴直接威脅美國國安川普空襲理由遭質疑/a-80311534",
+      "thumbnail": "https://static.dw.com/image/80309420_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-29T08:08:15.979Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "演員興訴稱《GTA 6》角色與自己相似",
+      "url": "https://www.bbc.com/zhongwen/articles/c60rr5rgkqr2o/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-01T05:14:28.921Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "一段婚外情的終結：間諜警告、川普的沉默與黃仁勛折戟",
+      "url": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-spy-trump/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-30T17:50:34+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "德國跨年煙花事故頻發 禁放爭議再起",
+      "url": "https://www.dw.com/zh-hant/德國跨年煙花事故頻發-禁放爭議再起/a-80335258",
+      "thumbnail": "https://static.dw.com/image/80329746_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T13:04:50.216Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "中風重生的蘇珊大媽：「我想演唱007電影主題曲」",
+      "url": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-01T01:33:20.906Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "川普打擊古巴或助推北京對台灣武力威懾",
+      "url": "https://cn.nytimes.com/world/20261230/trump-cuba-taiwan-china/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-taiwan-cuba-01-hwvk/29int-taiwan-cuba-01-hwvk-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-30T00:40:19+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "台灣副總統蕭美琴罕見訪問奧地利 尋求深化對歐關係",
+      "url": "https://www.dw.com/zh-hant/台灣副總統蕭美琴罕見訪問奧地利-尋求深化對歐關係/a-80335103",
+      "thumbnail": "https://static.dw.com/image/80334858_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T12:09:08.575Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "廣州法院宣告恆大地產破產",
+      "url": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-01T06:25:28.878Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "美國是如何試圖推翻古巴政府的",
+      "url": "https://cn.nytimes.com/world/20261229/us-cuba-blockade/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Cuba-WTK-bptw/11int-Cuba-WTK-bptw-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-29T03:07:53+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "中國晶片產業仍高度依賴國外設備與技術",
+      "url": "https://www.dw.com/zh-hant/中國晶片產業仍高度依賴國外設備與技術/a-80331883",
+      "thumbnail": "https://static.dw.com/image/80284494_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-01T15:01:27.202Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
+      "url": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/58ba/live/f8910550-05e5-11f2-83aa-1be806eb3ef7.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-01T13:44:55.334Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "在深圳華強北，一個中國夢和一個美國難題",
+      "url": "https://cn.nytimes.com/china/20261229/china-russia-shenzhen-chips/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-china-dispatch-glzh/10int-china-dispatch-glzh-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-28T22:54:25+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "中國擬立法防AI失控 極端情況下可下令銷毀",
+      "url": "https://www.dw.com/zh-hant/中國擬立法防ai失控-極端情況下可下令銷毀/a-80331458",
+      "thumbnail": "https://static.dw.com/image/79733926_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-01T12:22:38.865Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "特朗普重燃伊朗戰火，與國會的政治較量一觸即發",
+      "url": "https://www.bbc.com/zhongwen/articles/c6eqqg1xl7nwo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T04:07:20.709Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "2026年最值得關注的25部電影",
+      "url": "https://cn.nytimes.com/culture/20261223/notable-movies-2026-spider-man-backrooms/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/c23films/c23films-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-23",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "新疆MERS患者一名家屬抗體陽性 是否人傳人待查",
+      "url": "https://www.dw.com/zh-hant/新疆mers患者一名家屬抗體陽性-是否人傳人待查/a-80330638",
+      "thumbnail": "https://static.dw.com/image/77919585_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-01T10:44:52.277Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "英國18歲或以下終身禁煙令元旦日實施",
+      "url": "https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad",
+      "thumbnail": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-01T09:25:56.861Z",
+      "meta": "BBC 中文"
+    },
+    {
+      "title": "川普涉台言論暗示重大政策轉變？",
+      "url": "https://cn.nytimes.com/usa/20261229/trump-taiwan-china/zh-hant/",
+      "thumbnail": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-thumbLarge.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-29T04:41:20+00:00",
+      "meta": "紐約時報中文網"
+    },
+    {
+      "title": "恆大地產正式破產 碧桂園暫停外債償還",
+      "url": "https://www.dw.com/zh-hant/恆大地產正式破產-碧桂園暫停外債償還/a-80330435",
+      "thumbnail": "https://static.dw.com/image/68090614_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-01T10:44:35.719Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "為了變白，你到底有多拼？｜DW記者真心話",
+      "url": "https://www.dw.com/zh-hant/為了變白你到底有多拼dw記者真心話/video-80207184",
+      "thumbnail": "https://static.dw.com/image/49480487_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T14:01:40.26Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "網傳「長壽秘籍」有用麼？",
+      "url": "https://www.dw.com/zh-hant/網傳長壽秘籍有用麼/video-80203199",
+      "thumbnail": "https://static.dw.com/image/77872826_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-27T08:27:06.556Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "衰老，你害怕嗎？",
+      "url": "https://www.dw.com/zh-hant/衰老你害怕嗎/video-80203357",
+      "thumbnail": "https://static.dw.com/image/79478666_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-25T08:37:17.823Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "德語單詞為什麼這麼長？",
+      "url": "https://www.dw.com/zh-hant/德語單詞為什麼這麼長/video-80280023",
+      "thumbnail": "https://static.dw.com/image/66261353_602.png",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-24T13:24:54.786Z",
+      "meta": "DW 德國之聲中文"
+    },
+    {
+      "title": "德國聖誕集市改播AI音樂",
+      "url": "https://www.dw.com/zh-hant/德國聖誕集市改播ai音樂/video-80287434",
+      "thumbnail": "https://static.dw.com/image/80240980_602.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2026-12-23T14:44:17.384Z",
+      "meta": "DW 德國之聲中文"
+    }
+  ]
+}

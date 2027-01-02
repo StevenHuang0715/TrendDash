@@ -1,0 +1,414 @@
+{
+  "id": "paper",
+  "name": "報紙新聞",
+  "updated_at": "2027-01-02T17:40:34+00:00",
+  "ok": true,
+  "error": null,
+  "items": [
+    {
+      "title": "不滿貓纜共乘？大陸女遊客疑遭台人羞辱 網諷：看到洋流掛飾就懂了",
+      "url": "https://udn.com/news/story/7266/9976317",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/02/35666683.jpg&M=1&s=Y&x=117&y=0&sw=1163&sh=775&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T16:12:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "2005年動支公帑3142萬興建 兩蔣墓園「蔣陵」荒廢已逾21年",
+      "url": "https://def.ltn.com.tw/article/breakingnews/5690099",
+      "thumbnail": "https://img.ltn.com.tw/Upload/def/page/800S/2027/01/02/phpaiDBJt.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T09:38:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "才剛拍完婚紗 台積電工程師遭逆向車撞死 肇事駕駛竟嗆：我趕上班",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002946-260405",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2027-01-02/330/20270102002948.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T23:03:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "影／無意再與伊朗談！川普稱最高領袖恐已身亡 炸彈之母投彈畫面曝光",
+      "url": "https://udn.com/news/story/124061/9975969",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/02/35666108.jpg&M=1&s=Y&x=0&y=0&sw=1079&sh=719&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T11:29:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "台股百萬散戶不見了！股民曝殘酷真相全說了",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5690113",
+      "thumbnail": "https://img.ltn.com.tw/Upload/business/page/800S/2027/01/02/phpHSZM3x.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T10:46:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "台東首位女鄉長胡金娘辭世 地方追思傳奇一生",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002105-260407",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2027-01-02/330/20270102002108.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T16:20:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "女童冒12度低溫拭淚表演 特技團公開道歉承諾改善",
+      "url": "https://udn.com/news/story/7320/9976334",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/02/35666711.jpg&M=1&s=Y&x=0&y=0&sw=408&sh=272&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T16:36:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "事情有點大條！張景森看到示意圖驚呼：就是要活埋象山六巨石",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5690316",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2027/01/02/phpIuCtgY.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T16:11:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "來台23年歸化成功！杜力喜曬台灣護照 求韓國海關放過他",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002668-260404",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2027-01-02/330/20270102002678.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T20:18:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "藍營立委補選陣容公布 嘉市黃敏惠、彰化魏平政 台中禮讓白營吳皇昇",
+      "url": "https://udn.com/news/story/125103/9975716",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/02/35665780.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T08:31:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "未獲邀出席星宇首航高雄儀式 賴瑞隆說話了",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5690236",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2027/01/02/5690236_1_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T13:22:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "國民黨立委補選名單出爐 名醫預測最後結局",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002501-260407",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2027-01-02/330/20270102002531.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T19:23:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K",
+      "url": "https://udn.com/news/story/7251/9975454",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/24/35549287.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T03:29:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "獨家》再次突破中共封鎖 蕭美琴訪奧地利今返台",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5690015",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2027/01/01/5690015_1_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T05:55:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "陸客搭貓纜遭小水滴羞辱 北捷回應引爆台網友怒火：回這什麼幹話",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002903-260405",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2027-01-02/330/20270102002904.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T22:29:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "川普宣布攻擊伊朗！撂重話警告 敢打區域能源設施就摧毀經濟",
+      "url": "https://udn.com/news/story/124061/9975687",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/02/35665758.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T07:34:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "中1.2億樂透 同學借450萬拒還 無借據 被告主張贈與 法院判全還",
+      "url": "https://news.ltn.com.tw/news/society/paper/1784516",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2027/01/02/40.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T05:30:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "前一晚吃披薩 血脂還是超漂亮 譚敦慈：2物幾乎不碰",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002416-260418",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2027-01-02/330/20270102002437.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T18:14:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "巴西女星戶外沖澡意外觸電！倒地抽搐11秒 母親冒險救命影像曝",
+      "url": "https://udn.com/news/story/6812/9975724",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/02/35665805.jpg&M=1&s=Y&x=99&y=0&sw=1079&sh=719&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T09:14:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "台南五星餐廳天降人體！ 死者生前行蹤曝光",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5690029",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2027/01/02/5690029_1_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T06:18:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "洪曉蕾開箱阿聯酋頭等艙 浴室門「反射出穿著」網喊羨慕",
+      "url": "https://www.chinatimes.com/realtimenews/20270101001960-260404",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2027-01-01/330/20270101001962.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-01T12:52:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "美以恢復對伊朗大規模作戰！川普跨年夜已做決定 德黑蘭傳爆炸聲",
+      "url": "https://udn.com/news/story/124061/9975668",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/02/35665743.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T07:05:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "批章孝嚴阻兩蔣遷葬 扁嗆蔣萬安：你是家屬嗎？不然來驗DNA",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5690048",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2027/01/02/php7yU4Is.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T08:07:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "高雄2.35億人行道工程遭批「標線鬧劇」斑馬線被塗黑、待轉區剩一半",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002310-260405",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2027-01-02/330/20270102002311.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T17:24:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "12度低溫下8歲女童被迫滾大球? 女童邊哭邊搖呼拉圈表演引發眾怒",
+      "url": "https://udn.com/news/story/7324/9975807",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/02/35665876.png&M=1&s=Y&x=0&y=0&sw=1264&sh=843&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T09:58:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "韓國男童入池追紅鶴 木柵動物園：家長致歉孩子是特殊生",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5690349",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2027/01/02/5690349_1_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T16:53:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "美以密襲伊朗內幕曝！川普欲靠致命一擊 趁機體面撤回當地美軍",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002369-260408",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2027-01-02/330/20270102002370.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T18:00:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "北市士林死亡火警 39歲女「坐地上被燒死」...男友早起出門打工躲劫",
+      "url": "https://udn.com/news/story/7320/9976294",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/02/35666650.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T15:39:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "人行道不平整害秦慧珠先生慘摔！拒提國賠怕又被罵「跟蔣萬安作對」",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5690430",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2027/01/02/5690430_1_1.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T20:19:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "兩蔣早有專屬墓穴！昔花3142萬建「蔣陵」 揭荒廢21年秘辛",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002117-260407",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2027-01-02/330/20270102002118.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T16:34:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "美以攻擊伊朗規模曝！B-1轟炸機投下「炸彈之母」 行動估持續3至7天",
+      "url": "https://udn.com/news/story/124061/9975746",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/02/35665809.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T09:02:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "兄弟休季整備 鎖定豪、傑入團",
+      "url": "https://sports.ltn.com.tw/news/paper/1784539",
+      "thumbnail": "https://img.ltn.com.tw/Upload/sports/page/800S/2027/01/02/php6hFQAl.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T05:30:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "人均GDP將破5萬美元 貧富家庭差66.9倍",
+      "url": "https://www.chinatimes.com/newspapers/20270102000405-260110",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2027-01-02/330/B04A00_P_06_02.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T04:10:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "大戰紅鶴？南韓6歲童闖台北動物園紅鶴池 園方火速帶離回應了",
+      "url": "https://udn.com/news/story/7470/9976350",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/02/35666727.png&M=2&s=Y&x=0&y=874&sw=1026&sh=684&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T16:47:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "黃仁勳炒飯照全曝光！AI新創CEO上門求GPU 老黃親自下廚竟放三色豆",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5690244",
+      "thumbnail": "https://img.ltn.com.tw/Upload/business/page/800S/2027/01/02/phpkEh8OP.png",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T14:27:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "50歲女飲食清淡 腎功能兩年內暴跌 竟是一口爛牙害的",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002012-260418",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2027-01-02/330/20270102002013.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T15:38:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "新年開紅盤！2027年1月星座財運TOP5 金牛偏財驚人、第一名進帳相當可觀",
+      "url": "https://udn.com/news/story/7268/9966477",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/02/35665832.jpg&M=1&s=Y&x=0&y=0&sw=1200&sh=800&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T09:29:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "美軍重啟空襲伊朗！德黑蘭等5城爆炸 目標鎖定軍事指揮官",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5690046",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2027/01/02/php8fRftm.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T07:49:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "洋流女嘲諷共乘纜車大陸遊客 粉專曝光影片！網嘆：丟台灣人的臉",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002940-260407",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2027-01-02/330/20270102002952_20270102230506.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T23:19:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "美媒揭川普重啟伊朗戰爭內幕！ 盼最後一擊打出優勢再讓美軍撤離",
+      "url": "https://udn.com/news/story/124061/9976304",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/02/35666668.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T15:59:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "共軍上將又一人出事？原國防大學校長肖天亮遭免人大專委會職務",
+      "url": "https://def.ltn.com.tw/article/breakingnews/5690263",
+      "thumbnail": "https://img.ltn.com.tw/Upload/def/page/800S/2027/01/02/phpYHC9fC.jpeg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T14:07:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "美以斬首》伊朗：已摧毀以色列國防部 秀無人機反擊戰果",
+      "url": "https://www.chinatimes.com/realtimenews/20270102002645-260408",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2027-01-02/330/20270102002648.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T19:59:00+08:00",
+      "meta": "中時新聞網"
+    },
+    {
+      "title": "女童寒風中落淚表演滾大球引眾怒 特技團長出面說明",
+      "url": "https://udn.com/news/story/7324/9975944",
+      "thumbnail": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2027/01/02/35666080.jpg&M=1&s=Y&x=0&y=0&sw=929&sh=619&exp=3600&w=600",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T11:13:00+08:00",
+      "meta": "聯合新聞網"
+    },
+    {
+      "title": "女童寒冬穿短袖邊哭邊表演！網不捨私訊竟被嗆：不想看可以離開",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5690064",
+      "thumbnail": "https://img.ltn.com.tw/Upload/news/600/2027/01/02/phpyUX7W2.jpg",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T10:33:00+08:00",
+      "meta": "自由時報"
+    },
+    {
+      "title": "遭嗆「又不是妳的台北市」 賈永婕高EQ回應",
+      "url": "https://www.chinatimes.com/realtimenews/20270102000956-260404",
+      "thumbnail": "https://images.chinatimes.com/newsphoto/2027-01-02/330/20270102000957.png",
+      "score": null,
+      "score_label": null,
+      "time": "2027-01-02T09:43:00+08:00",
+      "meta": "中時新聞網"
+    }
+  ]
+}
